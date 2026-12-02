@@ -1,0 +1,68 @@
+{
+ "format": 1,
+ "packs": [
+  {
+   "id": "en_pre_a1_1",
+   "title_ar": "الإنجليزية: Pre-A1 (1/2)",
+   "size": 9071862,
+   "sha256": "04936a2dfd5b6c04eeeea64d14965503b4ba6733ecddd07c5a051de1f7b2af4d",
+   "url": "en_pre_a1_1.zip.txt"
+  },
+  {
+   "id": "en_pre_a1_2",
+   "title_ar": "الإنجليزية: Pre-A1 (2/2)",
+   "size": 2292766,
+   "sha256": "42f12e465c29f20b62f09fd211b38545e6659688e9caa276408db11784a7ab2e",
+   "url": "en_pre_a1_2.zip.txt"
+  },
+  {
+   "id": "en_a1_1",
+   "title_ar": "الإنجليزية: A1 (1/3)",
+   "size": 9051900,
+   "sha256": "cdae35ca3e96ac675b9a6e89bb1f03d09f406f729def2af8735e26b670b6ea21",
+   "url": "en_a1_1.zip.txt"
+  },
+  {
+   "id": "en_a1_2",
+   "title_ar": "الإنجليزية: A1 (2/3)",
+   "size": 9051795,
+   "sha256": "92c5e1f4df597b866e94e6b849f6e0b734b2b860d56690ae79dea8582c77a08d",
+   "url": "en_a1_2.zip.txt"
+  },
+  {
+   "id": "en_a1_3",
+   "title_ar": "الإنجليزية: A1 (3/3)",
+   "size": 4464301,
+   "sha256": "e81af83e5dc0b2be5ea1cb79b0b198bdbd5f3ef2f7aaab641062478d70dd4369",
+   "url": "en_a1_3.zip.txt"
+  },
+  {
+   "id": "en_a2_1",
+   "title_ar": "الإنجليزية: A2 (1/4)",
+   "size": 8987537,
+   "sha256": "3afffb0c0fd8c33b200ff8b7b6820bf3c2b96a99ae63765a3886faaf69f2bfb3",
+   "url": "en_a2_1.zip.txt"
+  },
+  {
+   "id": "en_a2_2",
+   "title_ar": "الإنجليزية: A2 (2/4)",
+   "size": 9026982,
+   "sha256": "49f1fe84ca10fbf538255e0b72d1c17fb8b3596a9dac486a46854b398e1e7605",
+   "url": "en_a2_2.zip.txt"
+  },
+  {
+   "id": "en_a2_3",
+   "title_ar": "الإنجليزية: A2 (3/4)",
+   "size": 9035624,
+   "sha256": "065d9cb20d3ac0e711e512b2d5d533442c591f366dc1bc97f74f1d15972e2fe8",
+   "url": "en_a2_3.zip.txt"
+  },
+  {
+   "id": "en_a2_4",
+   "title_ar": "الإنجليزية: A2 (4/4)",
+   "size": 3991880,
+   "sha256": "e9da7ec60e13e4374cd6e61dff2c536ced8649cf93db2a124d2c4ce9aeaaa40d",
+   "url": "en_a2_4.zip.txt"
+  }
+ ]
+}
