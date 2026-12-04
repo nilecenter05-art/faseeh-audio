@@ -161,6 +161,15 @@
    "url": "en_pre_a1_fragments_2.zip.txt",
    "level": "pre_a1",
    "kind": "fragments"
+  },
+  {
+   "id": "en_pre_a1_stories",
+   "title_ar": "الإنجليزية: قصص ومقالات Pre-A1",
+   "size": 18951245,
+   "sha256": "57af8c87714e6c80e3fc3dd06eb9199e1316f1e1a6e28660b1b654a6d216f7cd",
+   "url": "en_pre_a1_stories.zip.txt",
+   "level": "pre_a1",
+   "kind": "stories"
   }
  ]
 }
