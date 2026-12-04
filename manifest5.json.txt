@@ -143,6 +143,15 @@
    "url": "ar_pre_a1_stories.zip.txt",
    "level": "pre_a1",
    "kind": "stories"
+  },
+  {
+   "id": "en_pre_a1_fragments_1",
+   "title_ar": "الإنجليزية: جمل التمارين Pre-A1 (1/2)",
+   "size": 5903935,
+   "sha256": "969e44988818d94ad4f6f20a516f8f052960ac65c2c6ea877a82f2192b81bafd",
+   "url": "en_pre_a1_fragments_1.zip.txt",
+   "level": "pre_a1",
+   "kind": "fragments"
   }
  ]
 }
