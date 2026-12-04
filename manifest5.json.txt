@@ -80,6 +80,15 @@
    "url": "en_vocab_pre_a1_1.zip.txt",
    "level": "pre_a1",
    "kind": "vocab"
+  },
+  {
+   "id": "ar_vocab_pre_a1_1",
+   "title_ar": "العربية: مفردات Pre-A1",
+   "size": 1606306,
+   "sha256": "96665b49f53ce0977e63ed2817da9007ac4d0b2f25f8b207d68c5a2c5c947e98",
+   "url": "ar_vocab_pre_a1_1.zip.txt",
+   "level": "pre_a1",
+   "kind": "vocab"
   }
  ]
 }
