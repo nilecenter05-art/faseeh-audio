@@ -71,6 +71,15 @@
    "sha256": "004e40401bea74caba4b99105fcfdd675559d0b1015712ecd23f99993c10c43a",
    "url": "ar_narrator_1.zip.txt",
    "kind": "narration"
+  },
+  {
+   "id": "en_vocab_pre_a1_1",
+   "title_ar": "الإنجليزية: مفردات Pre-A1 (1/1)",
+   "size": 1457899,
+   "sha256": "f935446c9de09aaf46693bbd32bab51a514f79b7002d7fa748a13d046346872d",
+   "url": "en_vocab_pre_a1_1.zip.txt",
+   "level": "pre_a1",
+   "kind": "vocab"
   }
  ]
 }
