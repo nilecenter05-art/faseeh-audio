@@ -134,6 +134,15 @@
    "url": "ar_pre_a1_dialogues.zip.txt",
    "level": "pre_a1",
    "kind": "dialogues"
+  },
+  {
+   "id": "ar_pre_a1_stories",
+   "title_ar": "العربية: قصص ومقالات Pre-A1",
+   "size": 15540397,
+   "sha256": "d9c7b223a5d73ddf3a16f18fd219b0c52f95fe92bdd9bb42d24f2d4ac35e91b7",
+   "url": "ar_pre_a1_stories.zip.txt",
+   "level": "pre_a1",
+   "kind": "stories"
   }
  ]
 }
