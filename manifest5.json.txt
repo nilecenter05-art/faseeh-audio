@@ -179,6 +179,15 @@
    "url": "en_pre_a1_dialogues.zip.txt",
    "level": "pre_a1",
    "kind": "dialogues"
+  },
+  {
+   "id": "ar_a1_teacher_1",
+   "title_ar": "العربية: شرح المعلم A1 (1/3)",
+   "size": 17806418,
+   "sha256": "f6f1247920160974236e96e9fa112afff1a34d90d475c2e34df2bfc64983bea6",
+   "url": "ar_a1_teacher_1.zip.txt",
+   "level": "a1",
+   "kind": "teacher"
   }
  ]
 }
