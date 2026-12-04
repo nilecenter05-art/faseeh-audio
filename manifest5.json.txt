@@ -188,6 +188,15 @@
    "url": "ar_a1_teacher_1.zip.txt",
    "level": "a1",
    "kind": "teacher"
+  },
+  {
+   "id": "ar_a1_teacher_2",
+   "title_ar": "العربية: شرح المعلم A1 (2/3)",
+   "size": 18071598,
+   "sha256": "873d2b7e46e41c0430ea3a302d64d97190fa0efab001daeb242fcb68961190b4",
+   "url": "ar_a1_teacher_2.zip.txt",
+   "level": "a1",
+   "kind": "teacher"
   }
  ]
 }
