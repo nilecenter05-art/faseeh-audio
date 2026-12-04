@@ -89,6 +89,15 @@
    "url": "ar_vocab_pre_a1_1.zip.txt",
    "level": "pre_a1",
    "kind": "vocab"
+  },
+  {
+   "id": "ar_pre_a1_teacher_1",
+   "title_ar": "العربية: شرح المعلم Pre-A1 (1/2)",
+   "size": 19485158,
+   "sha256": "17cb1252f9e8cee8b9525ceb62ffff59a3efc2f81711cb2e1ea5e53625ba02e0",
+   "url": "ar_pre_a1_teacher_1.zip.txt",
+   "level": "pre_a1",
+   "kind": "teacher"
   }
  ]
 }
