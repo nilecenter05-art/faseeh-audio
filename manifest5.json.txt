@@ -170,6 +170,15 @@
    "url": "en_pre_a1_stories.zip.txt",
    "level": "pre_a1",
    "kind": "stories"
+  },
+  {
+   "id": "en_pre_a1_dialogues",
+   "title_ar": "الإنجليزية: حوارات Pre-A1",
+   "size": 234190,
+   "sha256": "801e87b813be02c40056ef516e8ab8efc081f95cb259a5558667c777641515fb",
+   "url": "en_pre_a1_dialogues.zip.txt",
+   "level": "pre_a1",
+   "kind": "dialogues"
   }
  ]
 }
