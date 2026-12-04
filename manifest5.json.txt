@@ -125,6 +125,15 @@
    "url": "ar_pre_a1_teacher_2.zip.txt",
    "level": "pre_a1",
    "kind": "teacher"
+  },
+  {
+   "id": "ar_pre_a1_dialogues",
+   "title_ar": "العربية: حوارات Pre-A1",
+   "size": 205505,
+   "sha256": "685abb008554c49441eaab7cbbd1b46e0e14f7e6268464cad61480e8e14aeed6",
+   "url": "ar_pre_a1_dialogues.zip.txt",
+   "level": "pre_a1",
+   "kind": "dialogues"
   }
  ]
 }
