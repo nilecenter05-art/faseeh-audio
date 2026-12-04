@@ -98,6 +98,15 @@
    "url": "ar_pre_a1_teacher_1.zip.txt",
    "level": "pre_a1",
    "kind": "teacher"
+  },
+  {
+   "id": "ar_pre_a1_teacher_2",
+   "title_ar": "العربية: شرح المعلم Pre-A1 (2/2)",
+   "size": 13299670,
+   "sha256": "13388384c4e57d7bf80dd7f35563bdd20c04bba2361aee32fc3c39ef47ced67b",
+   "url": "ar_pre_a1_teacher_2.zip.txt",
+   "level": "pre_a1",
+   "kind": "teacher"
   }
  ]
 }
