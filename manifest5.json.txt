@@ -233,6 +233,15 @@
    "url": "ar_a1_dialogues.zip.txt",
    "level": "a1",
    "kind": "dialogues"
+  },
+  {
+   "id": "en_a1_fragments_1",
+   "title_ar": "الإنجليزية: جمل التمارين A1 (1/2)",
+   "size": 6845809,
+   "sha256": "87bd76bb68b0044f18aa1011e3d6b7358107bede887686bebdaba36b6e4a9a73",
+   "url": "en_a1_fragments_1.zip.txt",
+   "level": "a1",
+   "kind": "fragments"
   }
  ]
 }
