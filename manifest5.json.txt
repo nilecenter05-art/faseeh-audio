@@ -251,6 +251,15 @@
    "url": "en_a1_fragments_2.zip.txt",
    "level": "a1",
    "kind": "fragments"
+  },
+  {
+   "id": "en_a1_stories_1",
+   "title_ar": "الإنجليزية: قصص ومقالات A1 (1/2)",
+   "size": 22970958,
+   "sha256": "7b2aa14a1274c869713e0e932025179092cb96c37e3df7c4a4345924f9215484",
+   "url": "en_a1_stories_1.zip.txt",
+   "level": "a1",
+   "kind": "stories"
   }
  ]
 }
