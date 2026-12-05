@@ -224,6 +224,15 @@
    "url": "ar_a1_stories_2.zip.txt",
    "level": "a1",
    "kind": "stories"
+  },
+  {
+   "id": "ar_a1_dialogues",
+   "title_ar": "العربية: حوارات A1",
+   "size": 488987,
+   "sha256": "1ba67889b8b43005d29f9711b6605b1ec18cadb66f7415831709825d27254e44",
+   "url": "ar_a1_dialogues.zip.txt",
+   "level": "a1",
+   "kind": "dialogues"
   }
  ]
 }
