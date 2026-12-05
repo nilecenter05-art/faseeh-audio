@@ -523,6 +523,16 @@
    "level": "a2",
    "kind": "dialogues",
    "source": "en_a2_dialogues"
+  },
+  {
+   "id": "ar_b1_teacher_1a",
+   "title_ar": "العربية: شرح المعلم B1 (1/4) - a",
+   "size": 26297235,
+   "sha256": "b7295902bfadff5c1df5b344a36407fc2c36fb4401d77b5c17ff5a742fc6c4b5",
+   "url": "ar_b1_teacher_1a.zip.txt",
+   "level": "b1",
+   "kind": "teacher",
+   "source": "ar_b1_teacher_1"
   }
  ]
 }
