@@ -260,6 +260,15 @@
    "url": "en_a1_stories_1.zip.txt",
    "level": "a1",
    "kind": "stories"
+  },
+  {
+   "id": "en_a1_dialogues",
+   "title_ar": "الإنجليزية: حوارات A1",
+   "size": 1401460,
+   "sha256": "f7575e77b06c5cdaa2d0bee9d4f8010fc46c1fe1fbc1dc7afae9de4c733245ba",
+   "url": "en_a1_dialogues.zip.txt",
+   "level": "a1",
+   "kind": "dialogues"
   }
  ]
 }
