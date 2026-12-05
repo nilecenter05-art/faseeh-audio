@@ -423,6 +423,16 @@
    "level": "a2",
    "kind": "fragments",
    "source": "en_a2_fragments_1"
+  },
+  {
+   "id": "en_a2_fragments_2",
+   "title_ar": "الإنجليزية: جمل التمارين A2 (2/2)",
+   "size": 13613723,
+   "sha256": "a85e5d1352cf6238c638ab4ac34b5ad84138c6f2d5ff16941902d5dab64dd22f",
+   "url": "en_a2_fragments_2.zip.txt",
+   "level": "a2",
+   "kind": "fragments",
+   "source": "en_a2_fragments_2"
   }
  ]
 }
