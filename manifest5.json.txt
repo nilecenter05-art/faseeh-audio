@@ -593,6 +593,16 @@
    "level": "b1",
    "kind": "teacher",
    "source": "ar_b1_teacher_4"
+  },
+  {
+   "id": "ar_b1_teacher_4b",
+   "title_ar": "العربية: شرح المعلم B1 (4/4) - b",
+   "size": 1241111,
+   "sha256": "deca05f4c1c99c9f0f4b566706686c95d1cc4cd112349e0c86e3e2c238ba9df8",
+   "url": "ar_b1_teacher_4b.zip.txt",
+   "level": "b1",
+   "kind": "teacher",
+   "source": "ar_b1_teacher_4"
   }
  ]
 }
