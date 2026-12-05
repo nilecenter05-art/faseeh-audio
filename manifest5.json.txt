@@ -316,16 +316,6 @@
    "kind": "teacher"
   },
   {
-   "id": "ar_a2_stories_1c",
-   "title_ar": "العربية: قصص ومقالات A2 (1/2) - c",
-   "size": 26204428,
-   "sha256": "8442f3b3602e585744fba5040412784fac32756d3b1538e97e5af7e2ff061b42",
-   "url": "ar_a2_stories_1c.zip.txt",
-   "level": "a2",
-   "kind": "stories",
-   "source": "ar_a2_stories_1"
-  },
-  {
    "id": "ar_a2_stories_1d",
    "title_ar": "العربية: قصص ومقالات A2 (1/2) - d",
    "size": 25955707,
@@ -361,6 +351,16 @@
    "size": 26217504,
    "sha256": "80b7d45ff85cf2952197d3c6d17abd3857c0d7667e9a6e0f4db12d31d78ffa23",
    "url": "ar_a2_stories_1b.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "ar_a2_stories_1"
+  },
+  {
+   "id": "ar_a2_stories_1c",
+   "title_ar": "العربية: قصص ومقالات A2 (1/2) - c",
+   "size": 26221865,
+   "sha256": "2440d188e11b78cc5edda849b00af3a30973a43e33e341dc1f27dfce5e0e156a",
+   "url": "ar_a2_stories_1c.zip.txt",
    "level": "a2",
    "kind": "stories",
    "source": "ar_a2_stories_1"
