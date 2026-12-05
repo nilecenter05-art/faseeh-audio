@@ -513,6 +513,16 @@
    "level": "a2",
    "kind": "stories",
    "source": "en_a2_stories_2"
+  },
+  {
+   "id": "en_a2_dialogues",
+   "title_ar": "الإنجليزية: حوارات A2",
+   "size": 6262337,
+   "sha256": "d27783e44c6b10d95aa77e52c28a75cbccca8cf77b961ee18e32a2aa0db32318",
+   "url": "en_a2_dialogues.zip.txt",
+   "level": "a2",
+   "kind": "dialogues",
+   "source": "en_a2_dialogues"
   }
  ]
 }
