@@ -404,6 +404,15 @@
    "level": "a2",
    "kind": "stories",
    "source": "ar_a2_stories_2"
+  },
+  {
+   "id": "ar_a2_dialogues",
+   "title_ar": "العربية: حوارات A2",
+   "size": 1910355,
+   "sha256": "0296bc29cda3e4471b91913219f62cd50d8bac40f2c2f02d3e048f3d557cb676",
+   "url": "ar_a2_dialogues.zip.txt",
+   "level": "a2",
+   "kind": "dialogues"
   }
  ]
 }
