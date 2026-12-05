@@ -215,6 +215,15 @@
    "url": "ar_a1_stories_1.zip.txt",
    "level": "a1",
    "kind": "stories"
+  },
+  {
+   "id": "ar_a1_stories_2",
+   "title_ar": "العربية: قصص ومقالات A1 (2/2)",
+   "size": 31482489,
+   "sha256": "42baac1a564aa19a8936ae7e8fea02c5967ea1bd5f4ffe3e46d8bdc4bef084b4",
+   "url": "ar_a1_stories_2.zip.txt",
+   "level": "a1",
+   "kind": "stories"
   }
  ]
 }
