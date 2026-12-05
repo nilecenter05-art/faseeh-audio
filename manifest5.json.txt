@@ -60,7 +60,7 @@
    "title_ar": "الإنجليزية: A2 (2/4)",
    "size": 9026982,
    "sha256": "49f1fe84ca10fbf538255e0b72d1c17fb8b3596a9dac486a46854b398e1e7605",
-   "url": "en_a2_2.zip-1.txt",
+   "url": "en_a2_2.zip.txt",
    "level": "a2",
    "kind": "lesson"
   },
