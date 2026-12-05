@@ -269,6 +269,15 @@
    "url": "en_a1_dialogues.zip.txt",
    "level": "a1",
    "kind": "dialogues"
+  },
+  {
+   "id": "en_a1_stories_2",
+   "title_ar": "الإنجليزية: قصص ومقالات A1 (2/2)",
+   "size": 22174978,
+   "sha256": "fabbb7d04985be9954ada258d960c5982bfeb20155905e67dc768413d0783ac1",
+   "url": "en_a1_stories_2.zip.txt",
+   "level": "a1",
+   "kind": "stories"
   }
  ]
 }
