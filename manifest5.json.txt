@@ -242,6 +242,15 @@
    "url": "en_a1_fragments_1.zip.txt",
    "level": "a1",
    "kind": "fragments"
+  },
+  {
+   "id": "en_a1_fragments_2",
+   "title_ar": "الإنجليزية: جمل التمارين A1 (2/2)",
+   "size": 6708013,
+   "sha256": "9bb8ea2ec18c0efe54672ff46c2d6ef093dd5b51a9ec8932bbce5c85a5129da6",
+   "url": "en_a1_fragments_2.zip.txt",
+   "level": "a1",
+   "kind": "fragments"
   }
  ]
 }
