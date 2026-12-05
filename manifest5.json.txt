@@ -483,6 +483,16 @@
    "level": "a2",
    "kind": "stories",
    "source": "en_a2_stories_2"
+  },
+  {
+   "id": "en_a2_stories_2b",
+   "title_ar": "الإنجليزية: قصص ومقالات A2 (2/2) - b",
+   "size": 26031498,
+   "sha256": "44d993b50067c7fc2d827890fa5644ee5ca7817e0f43cfe42e40a4fa75fbb58d",
+   "url": "en_a2_stories_2b.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "en_a2_stories_2"
   }
  ]
 }
