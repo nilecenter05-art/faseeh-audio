@@ -384,6 +384,16 @@
    "level": "a2",
    "kind": "stories",
    "source": "ar_a2_stories_2"
+  },
+  {
+   "id": "ar_a2_stories_2d",
+   "title_ar": "العربية: قصص ومقالات A2 (2/2) - d",
+   "size": 26056552,
+   "sha256": "e4235673ca80cfa5fbcd5788ccbcac5d3b4e940722896ed0ea37d438b9dc4e5b",
+   "url": "ar_a2_stories_2d.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "ar_a2_stories_2"
   }
  ]
 }
