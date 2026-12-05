@@ -206,6 +206,15 @@
    "url": "ar_a1_teacher_3.zip.txt",
    "level": "a1",
    "kind": "teacher"
+  },
+  {
+   "id": "ar_a1_stories_1",
+   "title_ar": "العربية: قصص ومقالات A1 (1/2)",
+   "size": 31396671,
+   "sha256": "8dca2d899d2d4664ee64095e3f240b120b82c64e79722afce0ce402e6b8b81b2",
+   "url": "ar_a1_stories_1.zip.txt",
+   "level": "a1",
+   "kind": "stories"
   }
  ]
 }
