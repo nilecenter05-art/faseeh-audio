@@ -773,6 +773,16 @@
    "level": "b1",
    "kind": "fragments",
    "source": "en_b1_fragments_1"
+  },
+  {
+   "id": "ar_b1_dialogues",
+   "title_ar": "العربية: حوارات B1",
+   "size": 68425,
+   "sha256": "22d37d868d1b38d2fc85b023bcb599d9145ec3b4a473d2a7073d9318f4217260",
+   "url": "ar_b1_dialogues.zip.txt",
+   "level": "b1",
+   "kind": "dialogues",
+   "source": "ar_b1_dialogues"
   }
  ]
 }
