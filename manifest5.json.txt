@@ -603,6 +603,16 @@
    "level": "b1",
    "kind": "teacher",
    "source": "ar_b1_teacher_4"
+  },
+  {
+   "id": "ar_b1_stories_1a",
+   "title_ar": "العربية: قصص ومقالات B1 (1/8) - a",
+   "size": 26246748,
+   "sha256": "6a47a3f079f541922887a68ceb527e8daa7e17e18d71fe7cdeda3794bf8de063",
+   "url": "ar_b1_stories_1a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_1"
   }
  ]
 }
