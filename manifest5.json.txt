@@ -763,6 +763,16 @@
    "level": "b1",
    "kind": "stories",
    "source": "ar_b1_stories_8"
+  },
+  {
+   "id": "en_b1_fragments_1",
+   "title_ar": "الإنجليزية: جمل التمارين B1 (1/3)",
+   "size": 22146071,
+   "sha256": "24d0a751d202d4934fd59408198ece216cbdd3880b355b8bf17477fdaa14ddf9",
+   "url": "en_b1_fragments_1.zip.txt",
+   "level": "b1",
+   "kind": "fragments",
+   "source": "en_b1_fragments_1"
   }
  ]
 }
