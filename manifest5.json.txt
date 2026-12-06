@@ -663,6 +663,16 @@
    "level": "b1",
    "kind": "stories",
    "source": "ar_b1_stories_3"
+  },
+  {
+   "id": "ar_b1_stories_4a",
+   "title_ar": "العربية: قصص ومقالات B1 (4/8) - a",
+   "size": 26249119,
+   "sha256": "8b1f8f63a6bcabc88c930e543216ffa0ab08b6f3bfd00f0a1413dee9d823af27",
+   "url": "ar_b1_stories_4a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_4"
   }
  ]
 }
