@@ -1053,6 +1053,16 @@
    "level": "b2",
    "kind": "fragments",
    "source": "en_b2_fragments_3"
+  },
+  {
+   "id": "en_b2_stories_1a",
+   "title_ar": "الإنجليزية: قصص ومقالات B2 (1/4) - a",
+   "size": 7626674,
+   "sha256": "1d86fe897c56a712877a7f66b2aded22876a45cb76179a909c7251c4f3d3b1f6",
+   "url": "en_b2_stories_1a.zip.txt",
+   "level": "b2",
+   "kind": "stories",
+   "source": "en_b2_stories_1"
   }
  ]
 }
