@@ -1003,6 +1003,16 @@
    "level": "b2",
    "kind": "fragments",
    "source": "en_b2_fragments_1"
+  },
+  {
+   "id": "en_b2_fragments_1b",
+   "title_ar": "الإنجليزية: جمل التمارين B2 (1/3) - b",
+   "size": 3237896,
+   "sha256": "8bec457080111e87d441f436057ba6ea7b7c507dbfa681945a5212ce1e667f6f",
+   "url": "en_b2_fragments_1b.zip.txt",
+   "level": "b2",
+   "kind": "fragments",
+   "source": "en_b2_fragments_1"
   }
  ]
 }
