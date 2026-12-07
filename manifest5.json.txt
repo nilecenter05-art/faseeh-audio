@@ -1033,6 +1033,16 @@
    "level": "b2",
    "kind": "fragments",
    "source": "en_b2_fragments_2"
+  },
+  {
+   "id": "en_b2_fragments_3a",
+   "title_ar": "الإنجليزية: جمل التمارين B2 (3/3) - a",
+   "size": 6909280,
+   "sha256": "b3d6d062620d9495f5624fee797f20a14b365e6eb7e23f7bc86b6f8a9f7e005b",
+   "url": "en_b2_fragments_3a.zip.txt",
+   "level": "b2",
+   "kind": "fragments",
+   "source": "en_b2_fragments_3"
   }
  ]
 }
