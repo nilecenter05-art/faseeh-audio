@@ -913,6 +913,16 @@
    "level": "b1",
    "kind": "stories",
    "source": "en_b1_stories_5"
+  },
+  {
+   "id": "en_b1_stories_5b",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (5/8) - b",
+   "size": 7747728,
+   "sha256": "60bfcfe62e0e0e22b365543ef8b839aadf562e74dd5bbbf5b5fc821341f817ec",
+   "url": "en_b1_stories_5b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_5"
   }
  ]
 }
