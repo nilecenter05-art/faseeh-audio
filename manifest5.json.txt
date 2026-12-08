@@ -1213,6 +1213,16 @@
    "level": "c1",
    "kind": "fragments",
    "source": "en_c1_fragments_2"
+  },
+  {
+   "id": "en_c1_fragments_3a",
+   "title_ar": "الإنجليزية: جمل التمارين C1 (3/3) - a",
+   "size": 8110390,
+   "sha256": "71467346a9c86e577318d023227f0f7806fdec78a3a4ba5b8c3f6223d590d6fc",
+   "url": "en_c1_fragments_3a.zip.txt",
+   "level": "c1",
+   "kind": "fragments",
+   "source": "en_c1_fragments_3"
   }
  ]
 }
