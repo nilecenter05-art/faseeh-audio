@@ -1373,6 +1373,16 @@
    "level": "c2",
    "kind": "fragments",
    "source": "en_c2_fragments_3"
+  },
+  {
+   "id": "en_c2_stories_a",
+   "title_ar": "الإنجليزية: قصص ومقالات C2 - a",
+   "size": 7188629,
+   "sha256": "d7346582738ce6d70bfa1efc64dac7c36abd0a0136475010ecf247b8d5c058a9",
+   "url": "en_c2_stories_a.zip.txt",
+   "level": "c2",
+   "kind": "stories",
+   "source": "en_c2_stories"
   }
  ]
 }
