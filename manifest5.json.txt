@@ -1323,6 +1323,16 @@
    "level": "c2",
    "kind": "fragments",
    "source": "en_c2_fragments_1"
+  },
+  {
+   "id": "en_c2_fragments_1b",
+   "title_ar": "الإنجليزية: جمل التمارين C2 (1/3) - b",
+   "size": 4242253,
+   "sha256": "6c6c1347cae6c450dfb245b439f6d42257fe0f324fcbeff1b935c036e5c22741",
+   "url": "en_c2_fragments_1b.zip.txt",
+   "level": "c2",
+   "kind": "fragments",
+   "source": "en_c2_fragments_1"
   }
  ]
 }
