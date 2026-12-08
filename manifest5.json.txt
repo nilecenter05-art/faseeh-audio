@@ -1153,6 +1153,16 @@
    "level": "b2",
    "kind": "stories",
    "source": "en_b2_stories_4"
+  },
+  {
+   "id": "en_b2_dialogues",
+   "title_ar": "الإنجليزية: حوارات B2",
+   "size": 48512,
+   "sha256": "1067054bc4901d3b70a18caa9c47355b40619e914af023fc0857b99e47b47c8e",
+   "url": "en_b2_dialogues.zip.txt",
+   "level": "b2",
+   "kind": "dialogues",
+   "source": "en_b2_dialogues"
   }
  ]
 }
