@@ -1273,6 +1273,16 @@
    "level": "c1",
    "kind": "stories",
    "source": "en_c1_stories_2"
+  },
+  {
+   "id": "en_c1_stories_3a",
+   "title_ar": "الإنجليزية: قصص ومقالات C1 (3/4) - a",
+   "size": 11643825,
+   "sha256": "834d9e1450a38dacbf1985795b3c492d0c1c930068e1d6da1d938664c6992c2a",
+   "url": "en_c1_stories_3a.zip.txt",
+   "level": "c1",
+   "kind": "stories",
+   "source": "en_c1_stories_3"
   }
  ]
 }
