@@ -1183,6 +1183,16 @@
    "level": "c1",
    "kind": "fragments",
    "source": "en_c1_fragments_1"
+  },
+  {
+   "id": "en_c1_fragments_2a",
+   "title_ar": "الإنجليزية: جمل التمارين C1 (2/3) - a",
+   "size": 8975519,
+   "sha256": "b282d9d479816a7f72fcdec71373db29b57b88c0fd8a6c83987562ad2200f4a2",
+   "url": "en_c1_fragments_2a.zip.txt",
+   "level": "c1",
+   "kind": "fragments",
+   "source": "en_c1_fragments_2"
   }
  ]
 }
