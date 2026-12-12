@@ -1,0 +1,1471 @@
+{
+ "format": 1,
+ "packs": [
+  {
+   "id": "gen_c2",
+   "title_ar": "أصوات C2 (كاملة)",
+   "size": 614766,
+   "sha256": "fbf98898ec5c673a41893a3f9cbe9f37b45d3abccfb3410f280ffe86eb8cebe1",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-c2.zip",
+   "level": "c2",
+   "kind": "lesson"
+  },
+  {
+   "id": "gen_c1",
+   "title_ar": "أصوات C1 (كاملة)",
+   "size": 630420,
+   "sha256": "e931c85d02899eae07bef9136e479083129565b9c5d87536767c825c1d27ce9d",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-c1.zip",
+   "level": "c1",
+   "kind": "lesson"
+  },
+  {
+   "id": "gen_b2",
+   "title_ar": "أصوات B2 (كاملة)",
+   "size": 686527,
+   "sha256": "f6d98e339c5c2e0c30fc74c964a9862ac927203f360450c109b6fdafc44cbc3f",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-b2.zip",
+   "level": "b2",
+   "kind": "lesson"
+  },
+  {
+   "id": "gen_b1",
+   "title_ar": "أصوات B1 (كاملة)",
+   "size": 667926,
+   "sha256": "d58dff57fbb679d946b49f78c9ef5dbc4f7af6e78980bda6a403b6af78dbdb6e",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-b1.zip",
+   "level": "b1",
+   "kind": "lesson"
+  },
+  {
+   "id": "gen_a2",
+   "title_ar": "أصوات A2 (كاملة)",
+   "size": 21861642,
+   "sha256": "9018f1caeda5210b2fea871549d2c9df3ec31b822b622f712d130dc66f0c5f86",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-a2.zip",
+   "level": "a2",
+   "kind": "lesson"
+  },
+  {
+   "id": "gen_a1",
+   "title_ar": "أصوات A1 (كاملة)",
+   "size": 14257929,
+   "sha256": "10b552013b1ebc8771adf000df6d5a28455679c223a0ed8113b53baf651c85f0",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-a1.zip",
+   "level": "a1",
+   "kind": "lesson"
+  },
+  {
+   "id": "gen_pre_a1",
+   "title_ar": "أصوات Pre-A1 (كاملة)",
+   "size": 6911288,
+   "sha256": "ab8c9818b709d8beb5f5c6c2c1f5607a4117a132aa351cc13a540000bb724664",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-pre_a1.zip",
+   "level": "pre_a1",
+   "kind": "lesson"
+  },
+  {
+   "id": "en_pre_a1_1",
+   "title_ar": "الإنجليزية: Pre-A1 (1/2)",
+   "size": 9071862,
+   "sha256": "04936a2dfd5b6c04eeeea64d14965503b4ba6733ecddd07c5a051de1f7b2af4d",
+   "url": "en_pre_a1_1.zip.txt",
+   "level": "pre_a1",
+   "kind": "lesson"
+  },
+  {
+   "id": "en_pre_a1_2",
+   "title_ar": "الإنجليزية: Pre-A1 (2/2)",
+   "size": 2292766,
+   "sha256": "42f12e465c29f20b62f09fd211b38545e6659688e9caa276408db11784a7ab2e",
+   "url": "en_pre_a1_2.zip.txt",
+   "level": "pre_a1",
+   "kind": "lesson"
+  },
+  {
+   "id": "en_a1_1",
+   "title_ar": "الإنجليزية: A1 (1/3)",
+   "size": 9051900,
+   "sha256": "cdae35ca3e96ac675b9a6e89bb1f03d09f406f729def2af8735e26b670b6ea21",
+   "url": "en_a1_1.zip.txt",
+   "level": "a1",
+   "kind": "lesson"
+  },
+  {
+   "id": "en_a1_2",
+   "title_ar": "الإنجليزية: A1 (2/3)",
+   "size": 9051795,
+   "sha256": "92c5e1f4df597b866e94e6b849f6e0b734b2b860d56690ae79dea8582c77a08d",
+   "url": "en_a1_2.zip.txt",
+   "level": "a1",
+   "kind": "lesson"
+  },
+  {
+   "id": "en_a1_3",
+   "title_ar": "الإنجليزية: A1 (3/3)",
+   "size": 4464301,
+   "sha256": "e81af83e5dc0b2be5ea1cb79b0b198bdbd5f3ef2f7aaab641062478d70dd4369",
+   "url": "en_a1_3.zip.txt",
+   "level": "a1",
+   "kind": "lesson"
+  },
+  {
+   "id": "en_a2_1",
+   "title_ar": "الإنجليزية: A2 (1/4)",
+   "size": 8987537,
+   "sha256": "3afffb0c0fd8c33b200ff8b7b6820bf3c2b96a99ae63765a3886faaf69f2bfb3",
+   "url": "en_a2_1.zip.txt",
+   "level": "a2",
+   "kind": "lesson"
+  },
+  {
+   "id": "en_a2_2",
+   "title_ar": "الإنجليزية: A2 (2/4)",
+   "size": 9026982,
+   "sha256": "49f1fe84ca10fbf538255e0b72d1c17fb8b3596a9dac486a46854b398e1e7605",
+   "url": "en_a2_2.zip.txt",
+   "level": "a2",
+   "kind": "lesson"
+  },
+  {
+   "id": "en_a2_3",
+   "title_ar": "الإنجليزية: A2 (3/4)",
+   "size": 9035624,
+   "sha256": "065d9cb20d3ac0e711e512b2d5d533442c591f366dc1bc97f74f1d15972e2fe8",
+   "url": "en_a2_3.zip.txt",
+   "level": "a2",
+   "kind": "lesson"
+  },
+  {
+   "id": "en_a2_4",
+   "title_ar": "الإنجليزية: A2 (4/4)",
+   "size": 3991880,
+   "sha256": "e9da7ec60e13e4374cd6e61dff2c536ced8649cf93db2a124d2c4ce9aeaaa40d",
+   "url": "en_a2_4.zip.txt",
+   "level": "a2",
+   "kind": "lesson"
+  },
+  {
+   "id": "ar_narrator_1",
+   "title_ar": "فصيح: عبارات المعلم (كل المستويات)",
+   "size": 1581452,
+   "sha256": "004e40401bea74caba4b99105fcfdd675559d0b1015712ecd23f99993c10c43a",
+   "url": "ar_narrator_1.zip.txt",
+   "kind": "narration"
+  },
+  {
+   "id": "en_vocab_pre_a1_1",
+   "title_ar": "الإنجليزية: مفردات Pre-A1 (1/1)",
+   "size": 1457899,
+   "sha256": "f935446c9de09aaf46693bbd32bab51a514f79b7002d7fa748a13d046346872d",
+   "url": "en_vocab_pre_a1_1.zip.txt",
+   "level": "pre_a1",
+   "kind": "vocab"
+  },
+  {
+   "id": "ar_vocab_pre_a1_1",
+   "title_ar": "العربية: مفردات Pre-A1",
+   "size": 1606306,
+   "sha256": "96665b49f53ce0977e63ed2817da9007ac4d0b2f25f8b207d68c5a2c5c947e98",
+   "url": "ar_vocab_pre_a1_1.zip.txt",
+   "level": "pre_a1",
+   "kind": "vocab"
+  },
+  {
+   "id": "ar_pre_a1_teacher_1",
+   "title_ar": "العربية: شرح المعلم Pre-A1 (1/2)",
+   "size": 19485158,
+   "sha256": "17cb1252f9e8cee8b9525ceb62ffff59a3efc2f81711cb2e1ea5e53625ba02e0",
+   "url": "ar_pre_a1_teacher_1.zip.txt",
+   "level": "pre_a1",
+   "kind": "teacher"
+  },
+  {
+   "id": "ar_pre_a1_teacher_2",
+   "title_ar": "العربية: شرح المعلم Pre-A1 (2/2)",
+   "size": 13299670,
+   "sha256": "13388384c4e57d7bf80dd7f35563bdd20c04bba2361aee32fc3c39ef47ced67b",
+   "url": "ar_pre_a1_teacher_2.zip.txt",
+   "level": "pre_a1",
+   "kind": "teacher"
+  },
+  {
+   "id": "ar_pre_a1_dialogues",
+   "title_ar": "العربية: حوارات Pre-A1",
+   "size": 205505,
+   "sha256": "685abb008554c49441eaab7cbbd1b46e0e14f7e6268464cad61480e8e14aeed6",
+   "url": "ar_pre_a1_dialogues.zip.txt",
+   "level": "pre_a1",
+   "kind": "dialogues"
+  },
+  {
+   "id": "ar_pre_a1_stories",
+   "title_ar": "العربية: قصص ومقالات Pre-A1",
+   "size": 15540397,
+   "sha256": "d9c7b223a5d73ddf3a16f18fd219b0c52f95fe92bdd9bb42d24f2d4ac35e91b7",
+   "url": "ar_pre_a1_stories.zip.txt",
+   "level": "pre_a1",
+   "kind": "stories"
+  },
+  {
+   "id": "en_pre_a1_fragments_1",
+   "title_ar": "الإنجليزية: جمل التمارين Pre-A1 (1/2)",
+   "size": 5903935,
+   "sha256": "969e44988818d94ad4f6f20a516f8f052960ac65c2c6ea877a82f2192b81bafd",
+   "url": "en_pre_a1_fragments_1.zip.txt",
+   "level": "pre_a1",
+   "kind": "fragments"
+  },
+  {
+   "id": "en_pre_a1_fragments_2",
+   "title_ar": "الإنجليزية: جمل التمارين Pre-A1 (2/2)",
+   "size": 5998339,
+   "sha256": "d05c0d6de980ea6b31a297fc02ea9f9d2668456c0fe9ff2224a2e053ba0db175",
+   "url": "en_pre_a1_fragments_2.zip.txt",
+   "level": "pre_a1",
+   "kind": "fragments"
+  },
+  {
+   "id": "en_pre_a1_stories",
+   "title_ar": "الإنجليزية: قصص ومقالات Pre-A1",
+   "size": 18951245,
+   "sha256": "57af8c87714e6c80e3fc3dd06eb9199e1316f1e1a6e28660b1b654a6d216f7cd",
+   "url": "en_pre_a1_stories.zip.txt",
+   "level": "pre_a1",
+   "kind": "stories"
+  },
+  {
+   "id": "en_pre_a1_dialogues",
+   "title_ar": "الإنجليزية: حوارات Pre-A1",
+   "size": 234190,
+   "sha256": "801e87b813be02c40056ef516e8ab8efc081f95cb259a5558667c777641515fb",
+   "url": "en_pre_a1_dialogues.zip.txt",
+   "level": "pre_a1",
+   "kind": "dialogues"
+  },
+  {
+   "id": "ar_a1_teacher_1",
+   "title_ar": "العربية: شرح المعلم A1 (1/3)",
+   "size": 17806418,
+   "sha256": "f6f1247920160974236e96e9fa112afff1a34d90d475c2e34df2bfc64983bea6",
+   "url": "ar_a1_teacher_1.zip.txt",
+   "level": "a1",
+   "kind": "teacher"
+  },
+  {
+   "id": "ar_a1_teacher_2",
+   "title_ar": "العربية: شرح المعلم A1 (2/3)",
+   "size": 18071598,
+   "sha256": "873d2b7e46e41c0430ea3a302d64d97190fa0efab001daeb242fcb68961190b4",
+   "url": "ar_a1_teacher_2.zip.txt",
+   "level": "a1",
+   "kind": "teacher"
+  },
+  {
+   "id": "ar_a1_teacher_3",
+   "title_ar": "العربية: شرح المعلم A1 (3/3)",
+   "size": 17890531,
+   "sha256": "a86f20de2e771a099a1e236fd41d0369f78d3dc37b8468bb97d4012d59656539",
+   "url": "ar_a1_teacher_3.zip.txt",
+   "level": "a1",
+   "kind": "teacher"
+  },
+  {
+   "id": "ar_a1_stories_1",
+   "title_ar": "العربية: قصص ومقالات A1 (1/2)",
+   "size": 31396671,
+   "sha256": "8dca2d899d2d4664ee64095e3f240b120b82c64e79722afce0ce402e6b8b81b2",
+   "url": "ar_a1_stories_1.zip.txt",
+   "level": "a1",
+   "kind": "stories"
+  },
+  {
+   "id": "ar_a1_stories_2",
+   "title_ar": "العربية: قصص ومقالات A1 (2/2)",
+   "size": 31482489,
+   "sha256": "42baac1a564aa19a8936ae7e8fea02c5967ea1bd5f4ffe3e46d8bdc4bef084b4",
+   "url": "ar_a1_stories_2.zip.txt",
+   "level": "a1",
+   "kind": "stories"
+  },
+  {
+   "id": "ar_a1_dialogues",
+   "title_ar": "العربية: حوارات A1",
+   "size": 488987,
+   "sha256": "1ba67889b8b43005d29f9711b6605b1ec18cadb66f7415831709825d27254e44",
+   "url": "ar_a1_dialogues.zip.txt",
+   "level": "a1",
+   "kind": "dialogues"
+  },
+  {
+   "id": "en_a1_fragments_1",
+   "title_ar": "الإنجليزية: جمل التمارين A1 (1/2)",
+   "size": 6845809,
+   "sha256": "87bd76bb68b0044f18aa1011e3d6b7358107bede887686bebdaba36b6e4a9a73",
+   "url": "en_a1_fragments_1.zip.txt",
+   "level": "a1",
+   "kind": "fragments"
+  },
+  {
+   "id": "en_a1_fragments_2",
+   "title_ar": "الإنجليزية: جمل التمارين A1 (2/2)",
+   "size": 6708013,
+   "sha256": "9bb8ea2ec18c0efe54672ff46c2d6ef093dd5b51a9ec8932bbce5c85a5129da6",
+   "url": "en_a1_fragments_2.zip.txt",
+   "level": "a1",
+   "kind": "fragments"
+  },
+  {
+   "id": "en_a1_stories_1",
+   "title_ar": "الإنجليزية: قصص ومقالات A1 (1/2)",
+   "size": 22970958,
+   "sha256": "7b2aa14a1274c869713e0e932025179092cb96c37e3df7c4a4345924f9215484",
+   "url": "en_a1_stories_1.zip.txt",
+   "level": "a1",
+   "kind": "stories"
+  },
+  {
+   "id": "en_a1_dialogues",
+   "title_ar": "الإنجليزية: حوارات A1",
+   "size": 1401460,
+   "sha256": "f7575e77b06c5cdaa2d0bee9d4f8010fc46c1fe1fbc1dc7afae9de4c733245ba",
+   "url": "en_a1_dialogues.zip.txt",
+   "level": "a1",
+   "kind": "dialogues"
+  },
+  {
+   "id": "en_a1_stories_2",
+   "title_ar": "الإنجليزية: قصص ومقالات A1 (2/2)",
+   "size": 22174978,
+   "sha256": "fabbb7d04985be9954ada258d960c5982bfeb20155905e67dc768413d0783ac1",
+   "url": "en_a1_stories_2.zip.txt",
+   "level": "a1",
+   "kind": "stories"
+  },
+  {
+   "id": "ar_a2_teacher_1",
+   "title_ar": "العربية: شرح المعلم A2 (1/4)",
+   "size": 23280373,
+   "sha256": "16c3b0c4074f1e0fc073a264d7f76f07275b65ad8f8c6b85a5e10c1029f285b5",
+   "url": "ar_a2_teacher_1.zip.txt",
+   "level": "a2",
+   "kind": "teacher"
+  },
+  {
+   "id": "ar_a2_teacher_2",
+   "title_ar": "العربية: شرح المعلم A2 (2/4)",
+   "size": 22764461,
+   "sha256": "ce71a962c8f586ea42293c1f8a28a25ce3ce11cb79e7b8bec683bd6461fb2edc",
+   "url": "ar_a2_teacher_2.zip.txt",
+   "level": "a2",
+   "kind": "teacher"
+  },
+  {
+   "id": "ar_a2_teacher_3",
+   "title_ar": "العربية: شرح المعلم A2 (3/4)",
+   "size": 22497015,
+   "sha256": "eea99196c85bd2654dc2aa78317079c746050c687c61cefcceb97bbf20eea603",
+   "url": "ar_a2_teacher_3.zip.txt",
+   "level": "a2",
+   "kind": "teacher"
+  },
+  {
+   "id": "ar_a2_teacher_4",
+   "title_ar": "العربية: شرح المعلم A2 (4/4)",
+   "size": 22013780,
+   "sha256": "cc75b17d0887e4536bfc59bdfa9ab698fa5d4a1149ba33a565ab432425eb0de5",
+   "url": "ar_a2_teacher_4.zip.txt",
+   "level": "a2",
+   "kind": "teacher"
+  },
+  {
+   "id": "ar_a2_stories_1a",
+   "title_ar": "العربية: قصص ومقالات A2 (1/2) - a",
+   "size": 26278025,
+   "sha256": "b31efdd34f33b120eaf5198b8acb9c6329b0b7956d7d3cd3952048659204bf0a",
+   "url": "ar_a2_stories_1a.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "ar_a2_stories_1"
+  },
+  {
+   "id": "ar_a2_stories_1b",
+   "title_ar": "العربية: قصص ومقالات A2 (1/2) - b",
+   "size": 26217504,
+   "sha256": "80b7d45ff85cf2952197d3c6d17abd3857c0d7667e9a6e0f4db12d31d78ffa23",
+   "url": "ar_a2_stories_1b.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "ar_a2_stories_1"
+  },
+  {
+   "id": "ar_a2_stories_1c",
+   "title_ar": "العربية: قصص ومقالات A2 (1/2) - c",
+   "size": 26221865,
+   "sha256": "2440d188e11b78cc5edda849b00af3a30973a43e33e341dc1f27dfce5e0e156a",
+   "url": "ar_a2_stories_1c.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "ar_a2_stories_1"
+  },
+  {
+   "id": "ar_a2_stories_1d",
+   "title_ar": "العربية: قصص ومقالات A2 (1/2) - d",
+   "size": 26054924,
+   "sha256": "29d331abd2e675d816d000e8347d67832447bc6b351d1f1ce56ccb0d29058ff9",
+   "url": "ar_a2_stories_1d.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "ar_a2_stories_1"
+  },
+  {
+   "id": "ar_a2_stories_2a",
+   "title_ar": "العربية: قصص ومقالات A2 (2/2) - a",
+   "size": 26118327,
+   "sha256": "e67e6ee217881456cb030badb478b2629b1f53cb13b294e8dfe185ac465fb441",
+   "url": "ar_a2_stories_2a.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "ar_a2_stories_2"
+  },
+  {
+   "id": "ar_a2_stories_2b",
+   "title_ar": "العربية: قصص ومقالات A2 (2/2) - b",
+   "size": 26203022,
+   "sha256": "0db6a3e4fe2ec1018a4bd3df1e026fbeea0d1a8913b4a444fb2319019eb25bb2",
+   "url": "ar_a2_stories_2b.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "ar_a2_stories_2"
+  },
+  {
+   "id": "ar_a2_stories_2c",
+   "title_ar": "العربية: قصص ومقالات A2 (2/2) - c",
+   "size": 26073159,
+   "sha256": "0a4caa97c19f48d284100c92e580cd012f7591aa35146d2e609dc19195b240ce",
+   "url": "ar_a2_stories_2c.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "ar_a2_stories_2"
+  },
+  {
+   "id": "ar_a2_stories_2d",
+   "title_ar": "العربية: قصص ومقالات A2 (2/2) - d",
+   "size": 26056552,
+   "sha256": "e4235673ca80cfa5fbcd5788ccbcac5d3b4e940722896ed0ea37d438b9dc4e5b",
+   "url": "ar_a2_stories_2d.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "ar_a2_stories_2"
+  },
+  {
+   "id": "ar_a2_stories_2e",
+   "title_ar": "العربية: قصص ومقالات A2 (2/2) - e",
+   "size": 3393061,
+   "sha256": "efca93de1f65d71e1a76f88b0348e6d3146c89be6bbbbaf15e4b8a7974ff26ac",
+   "url": "ar_a2_stories_2e.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "ar_a2_stories_2"
+  },
+  {
+   "id": "ar_a2_dialogues",
+   "title_ar": "العربية: حوارات A2",
+   "size": 1910355,
+   "sha256": "0296bc29cda3e4471b91913219f62cd50d8bac40f2c2f02d3e048f3d557cb676",
+   "url": "ar_a2_dialogues.zip.txt",
+   "level": "a2",
+   "kind": "dialogues"
+  },
+  {
+   "id": "en_a2_fragments_1",
+   "title_ar": "الإنجليزية: جمل التمارين A2 (1/2)",
+   "size": 13578094,
+   "sha256": "88c7df0ae10f3d294b0493b7d741dfedea87ea4697eb79ad082c65c611ee213a",
+   "url": "en_a2_fragments_1.zip.txt",
+   "level": "a2",
+   "kind": "fragments",
+   "source": "en_a2_fragments_1"
+  },
+  {
+   "id": "en_a2_fragments_2",
+   "title_ar": "الإنجليزية: جمل التمارين A2 (2/2)",
+   "size": 13613723,
+   "sha256": "a85e5d1352cf6238c638ab4ac34b5ad84138c6f2d5ff16941902d5dab64dd22f",
+   "url": "en_a2_fragments_2.zip.txt",
+   "level": "a2",
+   "kind": "fragments",
+   "source": "en_a2_fragments_2"
+  },
+  {
+   "id": "en_a2_stories_1a",
+   "title_ar": "الإنجليزية: قصص ومقالات A2 (1/2) - a",
+   "size": 25902861,
+   "sha256": "39142d5e9d240a8e1e65111ec89b9f82490c9ef5d496f67c0cc294176868a454",
+   "url": "en_a2_stories_1a.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "en_a2_stories_1"
+  },
+  {
+   "id": "en_a2_stories_1b",
+   "title_ar": "الإنجليزية: قصص ومقالات A2 (1/2) - b",
+   "size": 26174619,
+   "sha256": "2c5cca7ff9fefd0e41e47533ce7e6ebdf9f7c4d8f5e2a5156f31bc3bdb0f8520",
+   "url": "en_a2_stories_1b.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "en_a2_stories_1"
+  },
+  {
+   "id": "en_a2_stories_1c",
+   "title_ar": "الإنجليزية: قصص ومقالات A2 (1/2) - c",
+   "size": 26175327,
+   "sha256": "ccf80eb8fbe3a94535c6c9428a1bd3ccd846d176bc9221e6a77bd0cc1703fe2e",
+   "url": "en_a2_stories_1c.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "en_a2_stories_1"
+  },
+  {
+   "id": "en_a2_stories_1d",
+   "title_ar": "الإنجليزية: قصص ومقالات A2 (1/2) - d",
+   "size": 15740166,
+   "sha256": "e4305bf68ec1a2fe975fa34fcfd71cd80a0f9610c8a0020cf97ca79a5116700d",
+   "url": "en_a2_stories_1d.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "en_a2_stories_1"
+  },
+  {
+   "id": "en_a2_stories_2a",
+   "title_ar": "الإنجليزية: قصص ومقالات A2 (2/2) - a",
+   "size": 26081544,
+   "sha256": "3caa5f3735b1ac5ad2ef78207d109f3ace696c384aa7775232e8979893d631cd",
+   "url": "en_a2_stories_2a.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "en_a2_stories_2"
+  },
+  {
+   "id": "en_a2_stories_2b",
+   "title_ar": "الإنجليزية: قصص ومقالات A2 (2/2) - b",
+   "size": 26031498,
+   "sha256": "44d993b50067c7fc2d827890fa5644ee5ca7817e0f43cfe42e40a4fa75fbb58d",
+   "url": "en_a2_stories_2b.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "en_a2_stories_2"
+  },
+  {
+   "id": "en_a2_stories_2c",
+   "title_ar": "الإنجليزية: قصص ومقالات A2 (2/2) - c",
+   "size": 25903210,
+   "sha256": "87c186840208a345492f0482d5792512d30594c566341f705e0eb192159406db",
+   "url": "en_a2_stories_2c.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "en_a2_stories_2"
+  },
+  {
+   "id": "en_a2_stories_2d",
+   "title_ar": "الإنجليزية: قصص ومقالات A2 (2/2) - d",
+   "size": 12987130,
+   "sha256": "4d50ae6512801a15b59140686fd80e5d89870a6e27ba4ab087289856cd30ca9e",
+   "url": "en_a2_stories_2d.zip.txt",
+   "level": "a2",
+   "kind": "stories",
+   "source": "en_a2_stories_2"
+  },
+  {
+   "id": "en_a2_dialogues",
+   "title_ar": "الإنجليزية: حوارات A2",
+   "size": 6262337,
+   "sha256": "d27783e44c6b10d95aa77e52c28a75cbccca8cf77b961ee18e32a2aa0db32318",
+   "url": "en_a2_dialogues.zip.txt",
+   "level": "a2",
+   "kind": "dialogues",
+   "source": "en_a2_dialogues"
+  },
+  {
+   "id": "ar_b1_teacher_1a",
+   "title_ar": "العربية: شرح المعلم B1 (1/4) - a",
+   "size": 26297235,
+   "sha256": "b7295902bfadff5c1df5b344a36407fc2c36fb4401d77b5c17ff5a742fc6c4b5",
+   "url": "ar_b1_teacher_1a.zip.txt",
+   "level": "b1",
+   "kind": "teacher",
+   "source": "ar_b1_teacher_1"
+  },
+  {
+   "id": "ar_b1_teacher_1b",
+   "title_ar": "العربية: شرح المعلم B1 (1/4) - b",
+   "size": 1884572,
+   "sha256": "ec6eabd0507b8454b25bf6366bec6ddffa1e9f43bd50aa758e2cfb5cbdf2b6ce",
+   "url": "ar_b1_teacher_1b.zip.txt",
+   "level": "b1",
+   "kind": "teacher",
+   "source": "ar_b1_teacher_1"
+  },
+  {
+   "id": "ar_b1_teacher_2a",
+   "title_ar": "العربية: شرح المعلم B1 (2/4) - a",
+   "size": 26296824,
+   "sha256": "6f68df8bcb51038228dcf9816cd460708af7c80517202b2bf7bf48bc99b5a484",
+   "url": "ar_b1_teacher_2a.zip.txt",
+   "level": "b1",
+   "kind": "teacher",
+   "source": "ar_b1_teacher_2"
+  },
+  {
+   "id": "ar_b1_teacher_2b",
+   "title_ar": "العربية: شرح المعلم B1 (2/4) - b",
+   "size": 1385602,
+   "sha256": "c19826ea46d3a82bb405960d662025d2ae2901d805ac3215b6de9f0785db88df",
+   "url": "ar_b1_teacher_2b.zip.txt",
+   "level": "b1",
+   "kind": "teacher",
+   "source": "ar_b1_teacher_2"
+  },
+  {
+   "id": "ar_b1_teacher_3a",
+   "title_ar": "العربية: شرح المعلم B1 (3/4) - a",
+   "size": 26294500,
+   "sha256": "84bd7a58c6712e2c3d82f0dd8f6565163b2ec951598e4efcf288183673fb4715",
+   "url": "ar_b1_teacher_3a.zip.txt",
+   "level": "b1",
+   "kind": "teacher",
+   "source": "ar_b1_teacher_3"
+  },
+  {
+   "id": "ar_b1_teacher_3b",
+   "title_ar": "العربية: شرح المعلم B1 (3/4) - b",
+   "size": 1418039,
+   "sha256": "ff77b365a34b1d31d3251da65a4993e83ab66ac7dc796fce42a2c53a487263ca",
+   "url": "ar_b1_teacher_3b.zip.txt",
+   "level": "b1",
+   "kind": "teacher",
+   "source": "ar_b1_teacher_3"
+  },
+  {
+   "id": "ar_b1_teacher_4a",
+   "title_ar": "العربية: شرح المعلم B1 (4/4) - a",
+   "size": 26288610,
+   "sha256": "939ff126c717636c80a24acd293ccc2d4ea11d22264e34f00ab695f01ecae95c",
+   "url": "ar_b1_teacher_4a.zip.txt",
+   "level": "b1",
+   "kind": "teacher",
+   "source": "ar_b1_teacher_4"
+  },
+  {
+   "id": "ar_b1_teacher_4b",
+   "title_ar": "العربية: شرح المعلم B1 (4/4) - b",
+   "size": 1241111,
+   "sha256": "deca05f4c1c99c9f0f4b566706686c95d1cc4cd112349e0c86e3e2c238ba9df8",
+   "url": "ar_b1_teacher_4b.zip.txt",
+   "level": "b1",
+   "kind": "teacher",
+   "source": "ar_b1_teacher_4"
+  },
+  {
+   "id": "ar_b1_stories_1a",
+   "title_ar": "العربية: قصص ومقالات B1 (1/8) - a",
+   "size": 26246748,
+   "sha256": "6a47a3f079f541922887a68ceb527e8daa7e17e18d71fe7cdeda3794bf8de063",
+   "url": "ar_b1_stories_1a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_1"
+  },
+  {
+   "id": "ar_b1_stories_1b",
+   "title_ar": "العربية: قصص ومقالات B1 (1/8) - b",
+   "size": 11506733,
+   "sha256": "af004e746cde6ac32bccfb2a9fc003713ebb3b3bf00aea8e8286699df788f0fa",
+   "url": "ar_b1_stories_1b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_1"
+  },
+  {
+   "id": "ar_b1_stories_2a",
+   "title_ar": "العربية: قصص ومقالات B1 (2/8) - a",
+   "size": 26257466,
+   "sha256": "7f7ee7837fa75566380754d4d7cb1e9c5ef201ba0613d0691305730a3c6267b2",
+   "url": "ar_b1_stories_2a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_2"
+  },
+  {
+   "id": "ar_b1_stories_2b",
+   "title_ar": "العربية: قصص ومقالات B1 (2/8) - b",
+   "size": 11734550,
+   "sha256": "2e30b710a6803549a79890f11224e05a1173e4ca1469ea06a12ba8a2571ec307",
+   "url": "ar_b1_stories_2b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_2"
+  },
+  {
+   "id": "ar_b1_stories_3a",
+   "title_ar": "العربية: قصص ومقالات B1 (3/8) - a",
+   "size": 26239031,
+   "sha256": "29d2836673ac41df3f0eb468f450ebac3dd80ade8cc0dd1242b48d91a588be54",
+   "url": "ar_b1_stories_3a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_3"
+  },
+  {
+   "id": "ar_b1_stories_3b",
+   "title_ar": "العربية: قصص ومقالات B1 (3/8) - b",
+   "size": 11179292,
+   "sha256": "6b098135149c64254a79eea6fa2e4610f9a17f0ad744e72a890a8abcf9fea366",
+   "url": "ar_b1_stories_3b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_3"
+  },
+  {
+   "id": "ar_b1_stories_4a",
+   "title_ar": "العربية: قصص ومقالات B1 (4/8) - a",
+   "size": 26249119,
+   "sha256": "8b1f8f63a6bcabc88c930e543216ffa0ab08b6f3bfd00f0a1413dee9d823af27",
+   "url": "ar_b1_stories_4a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_4"
+  },
+  {
+   "id": "ar_b1_stories_4b",
+   "title_ar": "العربية: قصص ومقالات B1 (4/8) - b",
+   "size": 11544387,
+   "sha256": "55f7f477e09012dd9a08480bdb33674c78452ecb177b7983e19eff01f13d9e1e",
+   "url": "ar_b1_stories_4b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_4"
+  },
+  {
+   "id": "ar_b1_stories_5a",
+   "title_ar": "العربية: قصص ومقالات B1 (5/8) - a",
+   "size": 26255006,
+   "sha256": "375df68cecf336080414ff475d02bb19f7ddfd661bf9bb1e2fce6fe9b31420ac",
+   "url": "ar_b1_stories_5a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_5"
+  },
+  {
+   "id": "ar_b1_stories_5b",
+   "title_ar": "العربية: قصص ومقالات B1 (5/8) - b",
+   "size": 11700091,
+   "sha256": "4a0c798d5c36b687c7f38b94e5af99c97ec73bbdfcea225010ff52c87ca96516",
+   "url": "ar_b1_stories_5b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_5"
+  },
+  {
+   "id": "ar_b1_stories_6a",
+   "title_ar": "العربية: قصص ومقالات B1 (6/8) - a",
+   "size": 26249231,
+   "sha256": "7b400f28f47944eb37a470d82368dbb81cb7d0cbe03a9452d9f9ec370058ea8a",
+   "url": "ar_b1_stories_6a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_6"
+  },
+  {
+   "id": "ar_b1_stories_6b",
+   "title_ar": "العربية: قصص ومقالات B1 (6/8) - b",
+   "size": 11094525,
+   "sha256": "4fa9d48d0a2b9123707f95d3b8fd824d17f0e826586adfb14a0c4ee3b385c1fd",
+   "url": "ar_b1_stories_6b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_6"
+  },
+  {
+   "id": "ar_b1_stories_7a",
+   "title_ar": "العربية: قصص ومقالات B1 (7/8) - a",
+   "size": 26253769,
+   "sha256": "783cca2cf3b344aff4a12ddb4d0ac4ddfbcff3e16d45f714056fdfa743af6f44",
+   "url": "ar_b1_stories_7a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_7"
+  },
+  {
+   "id": "ar_b1_stories_7b",
+   "title_ar": "العربية: قصص ومقالات B1 (7/8) - b",
+   "size": 11493081,
+   "sha256": "382eeac1de993f5434c67485be0f411c4d28d054dd0da9eb489332660ede9545",
+   "url": "ar_b1_stories_7b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_7"
+  },
+  {
+   "id": "ar_b1_stories_8a",
+   "title_ar": "العربية: قصص ومقالات B1 (8/8) - a",
+   "size": 26266131,
+   "sha256": "857ff835245f57a4ece865a3aeb05cd3c112695432b8de1a7cfeb42bf3a5657a",
+   "url": "ar_b1_stories_8a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_8"
+  },
+  {
+   "id": "ar_b1_stories_8b",
+   "title_ar": "العربية: قصص ومقالات B1 (8/8) - b",
+   "size": 11393869,
+   "sha256": "ae6b53f790f38af1d0f0450fb543e691f294b6cdf301df9205accd1e6e7dee7b",
+   "url": "ar_b1_stories_8b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_8"
+  },
+  {
+   "id": "en_b1_fragments_1",
+   "title_ar": "الإنجليزية: جمل التمارين B1 (1/3)",
+   "size": 22146071,
+   "sha256": "24d0a751d202d4934fd59408198ece216cbdd3880b355b8bf17477fdaa14ddf9",
+   "url": "en_b1_fragments_1.zip.txt",
+   "level": "b1",
+   "kind": "fragments",
+   "source": "en_b1_fragments_1"
+  },
+  {
+   "id": "ar_b1_dialogues",
+   "title_ar": "العربية: حوارات B1",
+   "size": 68425,
+   "sha256": "22d37d868d1b38d2fc85b023bcb599d9145ec3b4a473d2a7073d9318f4217260",
+   "url": "ar_b1_dialogues.zip.txt",
+   "level": "b1",
+   "kind": "dialogues",
+   "source": "ar_b1_dialogues"
+  },
+  {
+   "id": "en_b1_fragments_2",
+   "title_ar": "الإنجليزية: جمل التمارين B1 (2/3)",
+   "size": 23285352,
+   "sha256": "1b67074c062278f6e0ed048775ba81e5b5598dfa969c041124d8292d8c451e0f",
+   "url": "en_b1_fragments_2.zip.txt",
+   "level": "b1",
+   "kind": "fragments",
+   "source": "en_b1_fragments_2"
+  },
+  {
+   "id": "en_b1_fragments_3",
+   "title_ar": "الإنجليزية: جمل التمارين B1 (3/3)",
+   "size": 21833170,
+   "sha256": "cf4ea1d796d8518f02b0e8866bfac091e0c7a9e675f162722e57aac536a689aa",
+   "url": "en_b1_fragments_3.zip.txt",
+   "level": "b1",
+   "kind": "fragments",
+   "source": "en_b1_fragments_3"
+  },
+  {
+   "id": "ar_b1_stories_6c",
+   "title_ar": "العربية: قصص ومقالات B1 (6/8) - c",
+   "size": 223807,
+   "sha256": "a5888028e8a2fed92a2de36c1cee91868bb22bd875e76f3f08ecc85bfbb405c4",
+   "url": "ar_b1_stories_6c.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "ar_b1_stories_6"
+  },
+  {
+   "id": "en_b1_stories_1a",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (1/8) - a",
+   "size": 17895601,
+   "sha256": "e47db1f4e6d804921d4810c5fdd74d633c496bfc796d3df43a303aa6a57e1aa7",
+   "url": "en_b1_stories_1a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_1"
+  },
+  {
+   "id": "en_b1_stories_1b",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (1/8) - b",
+   "size": 7041389,
+   "sha256": "cdaf9f412af663ebd7cca4b85aa11578b24b3069ff0332710b80b03ca69f1555",
+   "url": "en_b1_stories_1b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_1"
+  },
+  {
+   "id": "en_b1_stories_1c",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (1/8) - c",
+   "size": 329671,
+   "sha256": "a008c55406b06662f3e46d4f162ad885c2bcd203ed086f8886a10e2da7212780",
+   "url": "en_b1_stories_1c.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_1"
+  },
+  {
+   "id": "en_b1_stories_2a",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (2/8) - a",
+   "size": 17890514,
+   "sha256": "42b0c2acb9fbc1395eae2bf397fd600e6ee8d50074340147d5a31c3c50989362",
+   "url": "en_b1_stories_2a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_2"
+  },
+  {
+   "id": "en_b1_stories_2b",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (2/8) - b",
+   "size": 7165849,
+   "sha256": "ae9d5aee0525549fbdd36768a9f3be6d0868d4d8c976e7b6cc3be49614d9489d",
+   "url": "en_b1_stories_2b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_2"
+  },
+  {
+   "id": "en_b1_stories_3a",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (3/8) - a",
+   "size": 17885835,
+   "sha256": "ba0608408a06547d85f2e682bf9f8435be3c5eaffbc15f479b06706d8087bb5e",
+   "url": "en_b1_stories_3a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_3"
+  },
+  {
+   "id": "en_b1_stories_3b",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (3/8) - b",
+   "size": 7148234,
+   "sha256": "34c8da7f2a7ca6028e7f119ff04bdff415116b8fb9784595622add566c35caa7",
+   "url": "en_b1_stories_3b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_3"
+  },
+  {
+   "id": "en_b1_stories_4a",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (4/8) - a",
+   "size": 17905726,
+   "sha256": "88fa67d4105d89a1da766aba15ecfa11c1ed2fa532590ed9331a9162a6cf0197",
+   "url": "en_b1_stories_4a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_4"
+  },
+  {
+   "id": "en_b1_stories_4b",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (4/8) - b",
+   "size": 6780861,
+   "sha256": "06544f7d0d987ea6e9fcdb20c5181540b21288f863e88e76e9b54e7566bc2a41",
+   "url": "en_b1_stories_4b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_4"
+  },
+  {
+   "id": "en_b1_stories_5a",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (5/8) - a",
+   "size": 17890366,
+   "sha256": "8ff3fdd62cdf6f2d9ef34ca88e417b9678df7ef902a769f97c614bfbc95d559c",
+   "url": "en_b1_stories_5a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_5"
+  },
+  {
+   "id": "en_b1_stories_5b",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (5/8) - b",
+   "size": 7747728,
+   "sha256": "60bfcfe62e0e0e22b365543ef8b839aadf562e74dd5bbbf5b5fc821341f817ec",
+   "url": "en_b1_stories_5b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_5"
+  },
+  {
+   "id": "en_b1_stories_6a",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (6/8) - a",
+   "size": 17890465,
+   "sha256": "ab7b829bb0e1f1718a2fcb80dc16d6efeb5c7a9f5b177693b2a180b58fa40176",
+   "url": "en_b1_stories_6a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_6"
+  },
+  {
+   "id": "en_b1_stories_6b",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (6/8) - b",
+   "size": 7564347,
+   "sha256": "8903169b749972fba0b3c99932dd62bb9015c80d885947d9d8714075ad02770b",
+   "url": "en_b1_stories_6b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_6"
+  },
+  {
+   "id": "en_b1_stories_7a",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (7/8) - a",
+   "size": 17890095,
+   "sha256": "0386385f34dcb9b145a022ee2d00143e50d80ed7ab472fb204efdebd2c77b7f5",
+   "url": "en_b1_stories_7a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_7"
+  },
+  {
+   "id": "en_b1_stories_7b",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (7/8) - b",
+   "size": 7560990,
+   "sha256": "f23f8344c3d86380d85593e39ce6c65cbd8091517d6dd91e0168635de976bc3b",
+   "url": "en_b1_stories_7b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_7"
+  },
+  {
+   "id": "en_b1_stories_8a",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (8/8) - a",
+   "size": 17890134,
+   "sha256": "64ca5fabf37501f97d4b8bd2062b6adf58884aa342ab50f756a865397fffaa45",
+   "url": "en_b1_stories_8a.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_8"
+  },
+  {
+   "id": "en_b1_stories_8b",
+   "title_ar": "الإنجليزية: قصص ومقالات B1 (8/8) - b",
+   "size": 7689856,
+   "sha256": "f00e1204af939e820227fe3a24017ca2e15c475d027f21225b43b3b4980bc216",
+   "url": "en_b1_stories_8b.zip.txt",
+   "level": "b1",
+   "kind": "stories",
+   "source": "en_b1_stories_8"
+  },
+  {
+   "id": "en_b1_dialogues",
+   "title_ar": "الإنجليزية: حوارات B1",
+   "size": 206561,
+   "sha256": "9dd3a305d7175a75a2807f30afae1ac226fe308175b65fc8dcc31fa5da266a1e",
+   "url": "en_b1_dialogues.zip.txt",
+   "level": "b1",
+   "kind": "dialogues",
+   "source": "en_b1_dialogues"
+  },
+  {
+   "id": "en_b2_fragments_1a",
+   "title_ar": "الإنجليزية: جمل التمارين B2 (1/3) - a",
+   "size": 17833772,
+   "sha256": "ec88529953663318b08706bf3980f89d8ff8cf76d96adb616df39e8490ecd86b",
+   "url": "en_b2_fragments_1a.zip.txt",
+   "level": "b2",
+   "kind": "fragments",
+   "source": "en_b2_fragments_1"
+  },
+  {
+   "id": "en_b2_fragments_1b",
+   "title_ar": "الإنجليزية: جمل التمارين B2 (1/3) - b",
+   "size": 3237896,
+   "sha256": "8bec457080111e87d441f436057ba6ea7b7c507dbfa681945a5212ce1e667f6f",
+   "url": "en_b2_fragments_1b.zip.txt",
+   "level": "b2",
+   "kind": "fragments",
+   "source": "en_b2_fragments_1"
+  },
+  {
+   "id": "en_b2_fragments_2a",
+   "title_ar": "الإنجليزية: جمل التمارين B2 (2/3) - a",
+   "size": 17886684,
+   "sha256": "97f4fc1135dc4ff634750b16c668abe97cf12810297121317b1ba47d3a5586da",
+   "url": "en_b2_fragments_2a.zip.txt",
+   "level": "b2",
+   "kind": "fragments",
+   "source": "en_b2_fragments_2"
+  },
+  {
+   "id": "en_b2_fragments_2b",
+   "title_ar": "الإنجليزية: جمل التمارين B2 (2/3) - b",
+   "size": 4057422,
+   "sha256": "635e962172c9908908fc65dc154c5b6a568ad64942707a153a2b21d627044ca8",
+   "url": "en_b2_fragments_2b.zip.txt",
+   "level": "b2",
+   "kind": "fragments",
+   "source": "en_b2_fragments_2"
+  },
+  {
+   "id": "en_b2_fragments_3a",
+   "title_ar": "الإنجليزية: جمل التمارين B2 (3/3) - a",
+   "size": 6909280,
+   "sha256": "b3d6d062620d9495f5624fee797f20a14b365e6eb7e23f7bc86b6f8a9f7e005b",
+   "url": "en_b2_fragments_3a.zip.txt",
+   "level": "b2",
+   "kind": "fragments",
+   "source": "en_b2_fragments_3"
+  },
+  {
+   "id": "en_b2_fragments_3b",
+   "title_ar": "الإنجليزية: جمل التمارين B2 (3/3) - b",
+   "size": 8380694,
+   "sha256": "358e893cf69b248b9cc7eb6ba8aa068bbcba21bd640970ccb3f9c12fbe1407cc",
+   "url": "en_b2_fragments_3b.zip.txt",
+   "level": "b2",
+   "kind": "fragments",
+   "source": "en_b2_fragments_3"
+  },
+  {
+   "id": "en_b2_stories_1a",
+   "title_ar": "الإنجليزية: قصص ومقالات B2 (1/4) - a",
+   "size": 7626674,
+   "sha256": "1d86fe897c56a712877a7f66b2aded22876a45cb76179a909c7251c4f3d3b1f6",
+   "url": "en_b2_stories_1a.zip.txt",
+   "level": "b2",
+   "kind": "stories",
+   "source": "en_b2_stories_1"
+  },
+  {
+   "id": "en_b2_stories_1b",
+   "title_ar": "الإنجليزية: قصص ومقالات B2 (1/4) - b",
+   "size": 7617854,
+   "sha256": "764da92c94e085a0792ff2ffccad45869dd1cf1e0c6e1b810e3092555f703847",
+   "url": "en_b2_stories_1b.zip.txt",
+   "level": "b2",
+   "kind": "stories",
+   "source": "en_b2_stories_1"
+  },
+  {
+   "id": "en_b2_stories_1c",
+   "title_ar": "الإنجليزية: قصص ومقالات B2 (1/4) - c",
+   "size": 7814998,
+   "sha256": "810a62907bf0d866fc7a62519790245ddec8e05b8f23d2058c024e40ab7dc8c4",
+   "url": "en_b2_stories_1c.zip.txt",
+   "level": "b2",
+   "kind": "stories",
+   "source": "en_b2_stories_1"
+  },
+  {
+   "id": "en_b2_stories_1d",
+   "title_ar": "الإنجليزية: قصص ومقالات B2 (1/4) - d",
+   "size": 190118,
+   "sha256": "7c97e9900c07155f6cd5dd10d530c65616d4f93138fe92e951f9e1887d99d0f7",
+   "url": "en_b2_stories_1d.zip.txt",
+   "level": "b2",
+   "kind": "stories",
+   "source": "en_b2_stories_1"
+  },
+  {
+   "id": "en_b2_stories_2a",
+   "title_ar": "الإنجليزية: قصص ومقالات B2 (2/4) - a",
+   "size": 11661485,
+   "sha256": "8f7623cc52f0e434a1f80a717d183d4cb90d8f24e4a60f4feaaf139ffda0957a",
+   "url": "en_b2_stories_2a.zip.txt",
+   "level": "b2",
+   "kind": "stories",
+   "source": "en_b2_stories_2"
+  },
+  {
+   "id": "en_b2_stories_2b",
+   "title_ar": "الإنجليزية: قصص ومقالات B2 (2/4) - b",
+   "size": 11714200,
+   "sha256": "3ed04e9735ca6721395ace24d793790a75823145bed7fb00e4f6ce293a4006a6",
+   "url": "en_b2_stories_2b.zip.txt",
+   "level": "b2",
+   "kind": "stories",
+   "source": "en_b2_stories_2"
+  },
+  {
+   "id": "en_b2_stories_3a",
+   "title_ar": "الإنجليزية: قصص ومقالات B2 (3/4) - a",
+   "size": 11650288,
+   "sha256": "75cc525259cc35979d9d1e579581773f2c279f486e4c4135635119b6faaa56fb",
+   "url": "en_b2_stories_3a.zip.txt",
+   "level": "b2",
+   "kind": "stories",
+   "source": "en_b2_stories_3"
+  },
+  {
+   "id": "en_b2_stories_3b",
+   "title_ar": "الإنجليزية: قصص ومقالات B2 (3/4) - b",
+   "size": 12195946,
+   "sha256": "c239698b88ccd20f42735204eb853aafd943bb22900b83a33681afbc5b295ecb",
+   "url": "en_b2_stories_3b.zip.txt",
+   "level": "b2",
+   "kind": "stories",
+   "source": "en_b2_stories_3"
+  },
+  {
+   "id": "en_b2_stories_4a",
+   "title_ar": "الإنجليزية: قصص ومقالات B2 (4/4) - a",
+   "size": 11718746,
+   "sha256": "452d48cec2ab8fc737b6cadb52ea670f5b27a6c42df97dafb805c2fba546c7ad",
+   "url": "en_b2_stories_4a.zip.txt",
+   "level": "b2",
+   "kind": "stories",
+   "source": "en_b2_stories_4"
+  },
+  {
+   "id": "en_b2_stories_4b",
+   "title_ar": "الإنجليزية: قصص ومقالات B2 (4/4) - b",
+   "size": 11434944,
+   "sha256": "ea2d7dac470cb716fc1675eac3006e0010804433f7d8267553be2823f2285e9e",
+   "url": "en_b2_stories_4b.zip.txt",
+   "level": "b2",
+   "kind": "stories",
+   "source": "en_b2_stories_4"
+  },
+  {
+   "id": "en_b2_dialogues",
+   "title_ar": "الإنجليزية: حوارات B2",
+   "size": 48512,
+   "sha256": "1067054bc4901d3b70a18caa9c47355b40619e914af023fc0857b99e47b47c8e",
+   "url": "en_b2_dialogues.zip.txt",
+   "level": "b2",
+   "kind": "dialogues",
+   "source": "en_b2_dialogues"
+  },
+  {
+   "id": "en_c1_fragments_1a",
+   "title_ar": "الإنجليزية: جمل التمارين C1 (1/3) - a",
+   "size": 8702169,
+   "sha256": "54d1896b6c3d0084b953635381de2d91e52c6323cf06cfd838f870efb4a13e3d",
+   "url": "en_c1_fragments_1a.zip.txt",
+   "level": "c1",
+   "kind": "fragments",
+   "source": "en_c1_fragments_1"
+  },
+  {
+   "id": "en_c1_fragments_1b",
+   "title_ar": "الإنجليزية: جمل التمارين C1 (1/3) - b",
+   "size": 9460861,
+   "sha256": "443d65156f4f0f92ac3adc891f9e0822e5f9fd3ed630fa8e9b0a480f78d302a3",
+   "url": "en_c1_fragments_1b.zip.txt",
+   "level": "c1",
+   "kind": "fragments",
+   "source": "en_c1_fragments_1"
+  },
+  {
+   "id": "en_c1_fragments_2a",
+   "title_ar": "الإنجليزية: جمل التمارين C1 (2/3) - a",
+   "size": 8975519,
+   "sha256": "b282d9d479816a7f72fcdec71373db29b57b88c0fd8a6c83987562ad2200f4a2",
+   "url": "en_c1_fragments_2a.zip.txt",
+   "level": "c1",
+   "kind": "fragments",
+   "source": "en_c1_fragments_2"
+  },
+  {
+   "id": "en_c1_fragments_2b",
+   "title_ar": "الإنجليزية: جمل التمارين C1 (2/3) - b",
+   "size": 10224539,
+   "sha256": "98f70cb77094bb8ef654a8b0b5bd07910888565cc31f1b7e1ad38a2d0c51afbe",
+   "url": "en_c1_fragments_2b.zip.txt",
+   "level": "c1",
+   "kind": "fragments",
+   "source": "en_c1_fragments_2"
+  },
+  {
+   "id": "en_c1_fragments_2c",
+   "title_ar": "الإنجليزية: جمل التمارين C1 (2/3) - c",
+   "size": 22762,
+   "sha256": "c933ac64b7456e669a01427a8da032798369b80ba0738f53ac9675067036e5ca",
+   "url": "en_c1_fragments_2c.zip.txt",
+   "level": "c1",
+   "kind": "fragments",
+   "source": "en_c1_fragments_2"
+  },
+  {
+   "id": "en_c1_fragments_3a",
+   "title_ar": "الإنجليزية: جمل التمارين C1 (3/3) - a",
+   "size": 8110390,
+   "sha256": "71467346a9c86e577318d023227f0f7806fdec78a3a4ba5b8c3f6223d590d6fc",
+   "url": "en_c1_fragments_3a.zip.txt",
+   "level": "c1",
+   "kind": "fragments",
+   "source": "en_c1_fragments_3"
+  },
+  {
+   "id": "en_c1_fragments_3b",
+   "title_ar": "الإنجليزية: جمل التمارين C1 (3/3) - b",
+   "size": 10199652,
+   "sha256": "63e9818bbb258ce5344282c855db587b7c21a04a7224f562f9401ea00f4518d4",
+   "url": "en_c1_fragments_3b.zip.txt",
+   "level": "c1",
+   "kind": "fragments",
+   "source": "en_c1_fragments_3"
+  },
+  {
+   "id": "en_c1_stories_1a",
+   "title_ar": "الإنجليزية: قصص ومقالات C1 (1/4) - a",
+   "size": 11215944,
+   "sha256": "45aac0d229e249e6c0b1c57560fbcd2ee33ade9c75962034acd89670472f8e6c",
+   "url": "en_c1_stories_1a.zip.txt",
+   "level": "c1",
+   "kind": "stories",
+   "source": "en_c1_stories_1"
+  },
+  {
+   "id": "en_c1_stories_1b",
+   "title_ar": "الإنجليزية: قصص ومقالات C1 (1/4) - b",
+   "size": 11520453,
+   "sha256": "82ed764744caecc439b7034619323d61dcf3265bed76f70f52ef4c54ac10e377",
+   "url": "en_c1_stories_1b.zip.txt",
+   "level": "c1",
+   "kind": "stories",
+   "source": "en_c1_stories_1"
+  },
+  {
+   "id": "en_c1_stories_2a",
+   "title_ar": "الإنجليزية: قصص ومقالات C1 (2/4) - a",
+   "size": 11097112,
+   "sha256": "696c95cbdcf654f46d9ab59c11df2987440f33153e0376bc5be1d474406868f5",
+   "url": "en_c1_stories_2a.zip.txt",
+   "level": "c1",
+   "kind": "stories",
+   "source": "en_c1_stories_2"
+  },
+  {
+   "id": "en_c1_stories_2b",
+   "title_ar": "الإنجليزية: قصص ومقالات C1 (2/4) - b",
+   "size": 11444806,
+   "sha256": "c014e5c7a13caff88b3070fdfd90b2cbca9ff8713e694583ff4c7a2b819a19a7",
+   "url": "en_c1_stories_2b.zip.txt",
+   "level": "c1",
+   "kind": "stories",
+   "source": "en_c1_stories_2"
+  },
+  {
+   "id": "en_c1_stories_3a",
+   "title_ar": "الإنجليزية: قصص ومقالات C1 (3/4) - a",
+   "size": 11643825,
+   "sha256": "834d9e1450a38dacbf1985795b3c492d0c1c930068e1d6da1d938664c6992c2a",
+   "url": "en_c1_stories_3a.zip.txt",
+   "level": "c1",
+   "kind": "stories",
+   "source": "en_c1_stories_3"
+  },
+  {
+   "id": "en_c1_stories_3b",
+   "title_ar": "الإنجليزية: قصص ومقالات C1 (3/4) - b",
+   "size": 11492555,
+   "sha256": "b03e103cc9ed9b20a69fefc893ac2e69dcd54dcf5519eeaeb20746e56d23cc11",
+   "url": "en_c1_stories_3b.zip.txt",
+   "level": "c1",
+   "kind": "stories",
+   "source": "en_c1_stories_3"
+  },
+  {
+   "id": "en_c1_stories_4a",
+   "title_ar": "الإنجليزية: قصص ومقالات C1 (4/4) - a",
+   "size": 11575271,
+   "sha256": "0bd783ca03f9a635bfbb9297a5fadfabf8177d06f8b0f1e6d54120937a0871f0",
+   "url": "en_c1_stories_4a.zip.txt",
+   "level": "c1",
+   "kind": "stories",
+   "source": "en_c1_stories_4"
+  },
+  {
+   "id": "en_c1_stories_4b",
+   "title_ar": "الإنجليزية: قصص ومقالات C1 (4/4) - b",
+   "size": 11174963,
+   "sha256": "15e042313953685154c131ee48394c9e34938d11f389d495a35c1ab745828a42",
+   "url": "en_c1_stories_4b.zip.txt",
+   "level": "c1",
+   "kind": "stories",
+   "source": "en_c1_stories_4"
+  },
+  {
+   "id": "en_c2_fragments_1a",
+   "title_ar": "الإنجليزية: جمل التمارين C2 (1/3) - a",
+   "size": 11643905,
+   "sha256": "8d8db021898677cd41fec70d68e63d9730b4ddb4c54e2a54fbb3f44d6a4a0869",
+   "url": "en_c2_fragments_1a.zip.txt",
+   "level": "c2",
+   "kind": "fragments",
+   "source": "en_c2_fragments_1"
+  },
+  {
+   "id": "en_c2_fragments_1b",
+   "title_ar": "الإنجليزية: جمل التمارين C2 (1/3) - b",
+   "size": 4242253,
+   "sha256": "6c6c1347cae6c450dfb245b439f6d42257fe0f324fcbeff1b935c036e5c22741",
+   "url": "en_c2_fragments_1b.zip.txt",
+   "level": "c2",
+   "kind": "fragments",
+   "source": "en_c2_fragments_1"
+  },
+  {
+   "id": "en_c2_fragments_2a",
+   "title_ar": "الإنجليزية: جمل التمارين C2 (2/3) - a",
+   "size": 11681101,
+   "sha256": "aa4442b12dc5c9762dda6171b27be27bdd76e089f9a29dd3e09824baa0e62174",
+   "url": "en_c2_fragments_2a.zip.txt",
+   "level": "c2",
+   "kind": "fragments",
+   "source": "en_c2_fragments_2"
+  },
+  {
+   "id": "en_c2_fragments_2b",
+   "title_ar": "الإنجليزية: جمل التمارين C2 (2/3) - b",
+   "size": 4157614,
+   "sha256": "7ad10ab332b155174d37207c0cac98093a053335073435b419f53dfe6088e010",
+   "url": "en_c2_fragments_2b.zip.txt",
+   "level": "c2",
+   "kind": "fragments",
+   "source": "en_c2_fragments_2"
+  },
+  {
+   "id": "en_c2_fragments_3a",
+   "title_ar": "الإنجليزية: جمل التمارين C2 (3/3) - a",
+   "size": 11240356,
+   "sha256": "7482655bd16af743e08ce9091d39f479e5d721c605e6186ecc016d6a951c760e",
+   "url": "en_c2_fragments_3a.zip.txt",
+   "level": "c2",
+   "kind": "fragments",
+   "source": "en_c2_fragments_3"
+  },
+  {
+   "id": "en_c2_fragments_3b",
+   "title_ar": "الإنجليزية: جمل التمارين C2 (3/3) - b",
+   "size": 4246530,
+   "sha256": "281da520a6906b2f148a21e448adeb9d10125e3906bfcdbc0ce5df04ef07cd6e",
+   "url": "en_c2_fragments_3b.zip.txt",
+   "level": "c2",
+   "kind": "fragments",
+   "source": "en_c2_fragments_3"
+  },
+  {
+   "id": "en_c2_stories_a",
+   "title_ar": "الإنجليزية: قصص ومقالات C2 - a",
+   "size": 7188629,
+   "sha256": "d7346582738ce6d70bfa1efc64dac7c36abd0a0136475010ecf247b8d5c058a9",
+   "url": "en_c2_stories_a.zip.txt",
+   "level": "c2",
+   "kind": "stories",
+   "source": "en_c2_stories"
+  },
+  {
+   "id": "en_c2_stories_b",
+   "title_ar": "الإنجليزية: قصص ومقالات C2 - b",
+   "size": 7339583,
+   "sha256": "ceb0bed833260a9e699bfc4ed0dbdd0323046d1e6e0a5938056b908ae0cf2a2d",
+   "url": "en_c2_stories_b.zip.txt",
+   "level": "c2",
+   "kind": "stories",
+   "source": "en_c2_stories"
+  },
+  {
+   "id": "en_c2_stories_c",
+   "title_ar": "الإنجليزية: قصص ومقالات C2 - c",
+   "size": 7344924,
+   "sha256": "9e0ccbe9a3609245e9876bc16202e0d77766df4cd3b9377aae81c27658c30c66",
+   "url": "en_c2_stories_c.zip.txt",
+   "level": "c2",
+   "kind": "stories",
+   "source": "en_c2_stories"
+  }
+ ]
+}
