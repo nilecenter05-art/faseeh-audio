@@ -2,6 +2,15 @@
  "format": 1,
  "packs": [
   {
+   "id": "ai_asr_en",
+   "title_ar": "حزمة الأذن (التعرّف على الكلام) — whisper tiny.en",
+   "size": 61668004,
+   "sha256": "94320ee9b4a489a439874ab8bfad010581d6fb1ab7926e9b305fd1383e219e25",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-ai_asr_en.zip",
+   "level": "",
+   "kind": "ai"
+  },
+  {
    "id": "gen_c2",
    "title_ar": "أصوات C2 (كاملة)",
    "size": 614766,
