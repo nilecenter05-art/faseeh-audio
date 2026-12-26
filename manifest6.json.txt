@@ -4174,7 +4174,7 @@
    "size": 881919,
    "sha256": "fbca8f418117c74b647569718d33af54b085b5354e8e31fe55537efd5f256dbc",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0163-0194_S.zip",
-   "level": "en_b1",
+   "level": "b1",
    "kind": "lesson",
    "clips": 32
   },
@@ -4184,7 +4184,7 @@
    "size": 772074,
    "sha256": "ecba672fcf868c79a47020d30ab05904c6d440ad1780fc20cdfd3afae6e93116",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0195-0225_S.zip",
-   "level": "en_b1",
+   "level": "b1",
    "kind": "lesson",
    "clips": 31
   },
@@ -4194,7 +4194,7 @@
    "size": 805376,
    "sha256": "e17041b3b0dd9ae57a2735fd2cf7f88c21206f1bd73d8800de7885c561539082",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0226-0256_S.zip",
-   "level": "en_b1",
+   "level": "b1",
    "kind": "lesson",
    "clips": 31
   },
@@ -4204,7 +4204,7 @@
    "size": 783999,
    "sha256": "d5df2fe3fcd2d6b5edbc636bf1b07ac04bca97a4213bc27ad61fc48d65588da5",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0257-0288_S.zip",
-   "level": "en_b1",
+   "level": "b1",
    "kind": "lesson",
    "clips": 32
   },
@@ -4214,7 +4214,7 @@
    "size": 747614,
    "sha256": "276dd7426760d77d11f680f1b407b694ad2f20617855a42aa9f6d5cad69cc613",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0289-0321_S.zip",
-   "level": "en_b1",
+   "level": "b1",
    "kind": "lesson",
    "clips": 33
   },
@@ -4224,7 +4224,7 @@
    "size": 763732,
    "sha256": "824d35adc000bf0d84c77d6d1cd75d05395443d4e7fbeb70d86c73f8c0cdbe06",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0322-0352_S.zip",
-   "level": "en_b1",
+   "level": "b1",
    "kind": "lesson",
    "clips": 31
   },
@@ -4234,7 +4234,7 @@
    "size": 845032,
    "sha256": "4b7e262f899471bbbeb6143471db9f0e4115a75059c915789e01fb8bb097d737",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0353-0384_S.zip",
-   "level": "en_b1",
+   "level": "b1",
    "kind": "lesson",
    "clips": 32
   },
@@ -4244,7 +4244,7 @@
    "size": 804829,
    "sha256": "c9d26bbd357badb81a157f006963fec358ddb4583b1e0afad55a1affdd32a474",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0385-0416_S.zip",
-   "level": "en_b1",
+   "level": "b1",
    "kind": "lesson",
    "clips": 32
   },
@@ -4254,7 +4254,7 @@
    "size": 767398,
    "sha256": "f274cbcf227fc375d7a115e4d353cfbda5adc5fc15d1360f3665f263e4c3c495",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0417-0447_S.zip",
-   "level": "en_b1",
+   "level": "b1",
    "kind": "lesson",
    "clips": 31
   },
@@ -4264,7 +4264,7 @@
    "size": 697159,
    "sha256": "6ffd0ff69de696efedfa79f778bf0d4c5aee4f3100a06d5794966d09da707936",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0448-0479_S.zip",
-   "level": "en_b1",
+   "level": "b1",
    "kind": "lesson",
    "clips": 32
   },
@@ -4274,7 +4274,7 @@
    "size": 620010,
    "sha256": "becaf068d92456ab49a9744b1f664e881788c7de4e5a8d8b00c4094ce7e7cae6",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0480-0510_S.zip",
-   "level": "en_b1",
+   "level": "b1",
    "kind": "lesson",
    "clips": 31
   },
@@ -4284,7 +4284,7 @@
    "size": 744937,
    "sha256": "7d370dde3ab534fc02d4beba82cd5b893effcb2b87256fa7ddb142bb1328baa4",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0511-0542_S.zip",
-   "level": "en_b1",
+   "level": "b1",
    "kind": "lesson",
    "clips": 32
   },
@@ -4294,7 +4294,7 @@
    "size": 751759,
    "sha256": "cb2262038f6898b491add49450204e208c253d2b5154a1389eb2a926867e4006",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0543-0573_S.zip",
-   "level": "en_b1",
+   "level": "b1",
    "kind": "lesson",
    "clips": 31
   },
@@ -4304,7 +4304,7 @@
    "size": 760637,
    "sha256": "c3a31fdda922e569beef4734b5310f944b709b2b70301bbd213e10d9649efcd9",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0574-0606_S.zip",
-   "level": "en_b1",
+   "level": "b1",
    "kind": "lesson",
    "clips": 33
   },
@@ -4314,7 +4314,7 @@
    "size": 264599,
    "sha256": "214c0c030628a71149c026483ef4a79043576a901b20ee4ba40a55eb8265448e",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0607-0617_S.zip",
-   "level": "en_b1",
+   "level": "b1",
    "kind": "lesson",
    "clips": 11
   }
