@@ -4187,6 +4187,16 @@
    "level": "en_b1",
    "kind": "lesson",
    "clips": 31
+  },
+  {
+   "id": "cur_b1_en_0226-0256",
+   "title_ar": "أصوات B1 إنجليزي — دفعة 0226–0256",
+   "size": 805376,
+   "sha256": "e17041b3b0dd9ae57a2735fd2cf7f88c21206f1bd73d8800de7885c561539082",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0226-0256_S.zip",
+   "level": "en_b1",
+   "kind": "lesson",
+   "clips": 31
   }
  ]
 }
