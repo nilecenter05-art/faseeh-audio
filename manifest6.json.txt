@@ -8,7 +8,8 @@
    "sha256": "94320ee9b4a489a439874ab8bfad010581d6fb1ab7926e9b305fd1383e219e25",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-ai_asr_en.zip",
    "level": "",
-   "kind": "ai"
+   "kind": "ai",
+   "clips": 0
   },
   {
    "id": "gen_c2",
@@ -17,7 +18,8 @@
    "sha256": "fbf98898ec5c673a41893a3f9cbe9f37b45d3abccfb3410f280ffe86eb8cebe1",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-c2.zip",
    "level": "c2",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 37
   },
   {
    "id": "gen_c1",
@@ -26,7 +28,8 @@
    "sha256": "e931c85d02899eae07bef9136e479083129565b9c5d87536767c825c1d27ce9d",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-c1.zip",
    "level": "c1",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 39
   },
   {
    "id": "gen_b2",
@@ -35,7 +38,8 @@
    "sha256": "f6d98e339c5c2e0c30fc74c964a9862ac927203f360450c109b6fdafc44cbc3f",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-b2.zip",
    "level": "b2",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 48
   },
   {
    "id": "gen_b1",
@@ -44,7 +48,8 @@
    "sha256": "d58dff57fbb679d946b49f78c9ef5dbc4f7af6e78980bda6a403b6af78dbdb6e",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-b1.zip",
    "level": "b1",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 51
   },
   {
    "id": "gen_a2",
@@ -53,7 +58,8 @@
    "sha256": "9018f1caeda5210b2fea871549d2c9df3ec31b822b622f712d130dc66f0c5f86",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-a2.zip",
    "level": "a2",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 1448
   },
   {
    "id": "gen_a1",
@@ -62,7 +68,8 @@
    "sha256": "10b552013b1ebc8771adf000df6d5a28455679c223a0ed8113b53baf651c85f0",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-a1.zip",
    "level": "a1",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 1290
   },
   {
    "id": "gen_pre_a1",
@@ -71,7 +78,8 @@
    "sha256": "ab8c9818b709d8beb5f5c6c2c1f5607a4117a132aa351cc13a540000bb724664",
    "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-gen-v1/pack-pre_a1.zip",
    "level": "pre_a1",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 807
   },
   {
    "id": "en_pre_a1_1",
@@ -80,7 +88,8 @@
    "sha256": "04936a2dfd5b6c04eeeea64d14965503b4ba6733ecddd07c5a051de1f7b2af4d",
    "url": "en_pre_a1_1.zip.txt",
    "level": "pre_a1",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 525
   },
   {
    "id": "en_pre_a1_2",
@@ -89,7 +98,8 @@
    "sha256": "42f12e465c29f20b62f09fd211b38545e6659688e9caa276408db11784a7ab2e",
    "url": "en_pre_a1_2.zip.txt",
    "level": "pre_a1",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 131
   },
   {
    "id": "en_a1_1",
@@ -98,7 +108,8 @@
    "sha256": "cdae35ca3e96ac675b9a6e89bb1f03d09f406f729def2af8735e26b670b6ea21",
    "url": "en_a1_1.zip.txt",
    "level": "a1",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 433
   },
   {
    "id": "en_a1_2",
@@ -107,7 +118,8 @@
    "sha256": "92c5e1f4df597b866e94e6b849f6e0b734b2b860d56690ae79dea8582c77a08d",
    "url": "en_a1_2.zip.txt",
    "level": "a1",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 413
   },
   {
    "id": "en_a1_3",
@@ -116,7 +128,8 @@
    "sha256": "e81af83e5dc0b2be5ea1cb79b0b198bdbd5f3ef2f7aaab641062478d70dd4369",
    "url": "en_a1_3.zip.txt",
    "level": "a1",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 185
   },
   {
    "id": "en_a2_1",
@@ -125,7 +138,8 @@
    "sha256": "3afffb0c0fd8c33b200ff8b7b6820bf3c2b96a99ae63765a3886faaf69f2bfb3",
    "url": "en_a2_1.zip.txt",
    "level": "a2",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 354
   },
   {
    "id": "en_a2_2",
@@ -134,7 +148,8 @@
    "sha256": "49f1fe84ca10fbf538255e0b72d1c17fb8b3596a9dac486a46854b398e1e7605",
    "url": "en_a2_2.zip.txt",
    "level": "a2",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 324
   },
   {
    "id": "en_a2_3",
@@ -143,7 +158,8 @@
    "sha256": "065d9cb20d3ac0e711e512b2d5d533442c591f366dc1bc97f74f1d15972e2fe8",
    "url": "en_a2_3.zip.txt",
    "level": "a2",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 330
   },
   {
    "id": "en_a2_4",
@@ -152,7 +168,8 @@
    "sha256": "e9da7ec60e13e4374cd6e61dff2c536ced8649cf93db2a124d2c4ce9aeaaa40d",
    "url": "en_a2_4.zip.txt",
    "level": "a2",
-   "kind": "lesson"
+   "kind": "lesson",
+   "clips": 149
   },
   {
    "id": "ar_narrator_1",
@@ -160,7 +177,8 @@
    "size": 1581452,
    "sha256": "004e40401bea74caba4b99105fcfdd675559d0b1015712ecd23f99993c10c43a",
    "url": "ar_narrator_1.zip.txt",
-   "kind": "narration"
+   "kind": "narration",
+   "clips": 91
   },
   {
    "id": "en_vocab_pre_a1_1",
@@ -169,7 +187,8 @@
    "sha256": "f935446c9de09aaf46693bbd32bab51a514f79b7002d7fa748a13d046346872d",
    "url": "en_vocab_pre_a1_1.zip.txt",
    "level": "pre_a1",
-   "kind": "vocab"
+   "kind": "vocab",
+   "clips": 314
   },
   {
    "id": "ar_vocab_pre_a1_1",
@@ -178,7 +197,8 @@
    "sha256": "96665b49f53ce0977e63ed2817da9007ac4d0b2f25f8b207d68c5a2c5c947e98",
    "url": "ar_vocab_pre_a1_1.zip.txt",
    "level": "pre_a1",
-   "kind": "vocab"
+   "kind": "vocab",
+   "clips": 304
   },
   {
    "id": "ar_pre_a1_teacher_1",
@@ -187,7 +207,8 @@
    "sha256": "17cb1252f9e8cee8b9525ceb62ffff59a3efc2f81711cb2e1ea5e53625ba02e0",
    "url": "ar_pre_a1_teacher_1.zip.txt",
    "level": "pre_a1",
-   "kind": "teacher"
+   "kind": "teacher",
+   "clips": 1500
   },
   {
    "id": "ar_pre_a1_teacher_2",
@@ -196,7 +217,8 @@
    "sha256": "13388384c4e57d7bf80dd7f35563bdd20c04bba2361aee32fc3c39ef47ced67b",
    "url": "ar_pre_a1_teacher_2.zip.txt",
    "level": "pre_a1",
-   "kind": "teacher"
+   "kind": "teacher",
+   "clips": 1500
   },
   {
    "id": "ar_pre_a1_dialogues",
@@ -205,7 +227,8 @@
    "sha256": "685abb008554c49441eaab7cbbd1b46e0e14f7e6268464cad61480e8e14aeed6",
    "url": "ar_pre_a1_dialogues.zip.txt",
    "level": "pre_a1",
-   "kind": "dialogues"
+   "kind": "dialogues",
+   "clips": 20
   },
   {
    "id": "ar_pre_a1_stories",
@@ -214,7 +237,8 @@
    "sha256": "d9c7b223a5d73ddf3a16f18fd219b0c52f95fe92bdd9bb42d24f2d4ac35e91b7",
    "url": "ar_pre_a1_stories.zip.txt",
    "level": "pre_a1",
-   "kind": "stories"
+   "kind": "stories",
+   "clips": 1057
   },
   {
    "id": "en_pre_a1_fragments_1",
@@ -223,7 +247,8 @@
    "sha256": "969e44988818d94ad4f6f20a516f8f052960ac65c2c6ea877a82f2192b81bafd",
    "url": "en_pre_a1_fragments_1.zip.txt",
    "level": "pre_a1",
-   "kind": "fragments"
+   "kind": "fragments",
+   "clips": 942
   },
   {
    "id": "en_pre_a1_fragments_2",
@@ -232,7 +257,8 @@
    "sha256": "d05c0d6de980ea6b31a297fc02ea9f9d2668456c0fe9ff2224a2e053ba0db175",
    "url": "en_pre_a1_fragments_2.zip.txt",
    "level": "pre_a1",
-   "kind": "fragments"
+   "kind": "fragments",
+   "clips": 941
   },
   {
    "id": "en_pre_a1_stories",
@@ -241,7 +267,8 @@
    "sha256": "57af8c87714e6c80e3fc3dd06eb9199e1316f1e1a6e28660b1b654a6d216f7cd",
    "url": "en_pre_a1_stories.zip.txt",
    "level": "pre_a1",
-   "kind": "stories"
+   "kind": "stories",
+   "clips": 1061
   },
   {
    "id": "en_pre_a1_dialogues",
@@ -250,7 +277,8 @@
    "sha256": "801e87b813be02c40056ef516e8ab8efc081f95cb259a5558667c777641515fb",
    "url": "en_pre_a1_dialogues.zip.txt",
    "level": "pre_a1",
-   "kind": "dialogues"
+   "kind": "dialogues",
+   "clips": 31
   },
   {
    "id": "ar_a1_teacher_1",
@@ -259,7 +287,8 @@
    "sha256": "f6f1247920160974236e96e9fa112afff1a34d90d475c2e34df2bfc64983bea6",
    "url": "ar_a1_teacher_1.zip.txt",
    "level": "a1",
-   "kind": "teacher"
+   "kind": "teacher",
+   "clips": 1357
   },
   {
    "id": "ar_a1_teacher_2",
@@ -268,7 +297,8 @@
    "sha256": "873d2b7e46e41c0430ea3a302d64d97190fa0efab001daeb242fcb68961190b4",
    "url": "ar_a1_teacher_2.zip.txt",
    "level": "a1",
-   "kind": "teacher"
+   "kind": "teacher",
+   "clips": 1357
   },
   {
    "id": "ar_a1_teacher_3",
@@ -277,7 +307,8 @@
    "sha256": "a86f20de2e771a099a1e236fd41d0369f78d3dc37b8468bb97d4012d59656539",
    "url": "ar_a1_teacher_3.zip.txt",
    "level": "a1",
-   "kind": "teacher"
+   "kind": "teacher",
+   "clips": 1357
   },
   {
    "id": "ar_a1_stories_1",
@@ -286,7 +317,8 @@
    "sha256": "8dca2d899d2d4664ee64095e3f240b120b82c64e79722afce0ce402e6b8b81b2",
    "url": "ar_a1_stories_1.zip.txt",
    "level": "a1",
-   "kind": "stories"
+   "kind": "stories",
+   "clips": 841
   },
   {
    "id": "ar_a1_stories_2",
@@ -295,7 +327,8 @@
    "sha256": "42baac1a564aa19a8936ae7e8fea02c5967ea1bd5f4ffe3e46d8bdc4bef084b4",
    "url": "ar_a1_stories_2.zip.txt",
    "level": "a1",
-   "kind": "stories"
+   "kind": "stories",
+   "clips": 841
   },
   {
    "id": "ar_a1_dialogues",
@@ -304,7 +337,8 @@
    "sha256": "1ba67889b8b43005d29f9711b6605b1ec18cadb66f7415831709825d27254e44",
    "url": "ar_a1_dialogues.zip.txt",
    "level": "a1",
-   "kind": "dialogues"
+   "kind": "dialogues",
+   "clips": 33
   },
   {
    "id": "en_a1_fragments_1",
@@ -313,7 +347,8 @@
    "sha256": "87bd76bb68b0044f18aa1011e3d6b7358107bede887686bebdaba36b6e4a9a73",
    "url": "en_a1_fragments_1.zip.txt",
    "level": "a1",
-   "kind": "fragments"
+   "kind": "fragments",
+   "clips": 938
   },
   {
    "id": "en_a1_fragments_2",
@@ -322,7 +357,8 @@
    "sha256": "9bb8ea2ec18c0efe54672ff46c2d6ef093dd5b51a9ec8932bbce5c85a5129da6",
    "url": "en_a1_fragments_2.zip.txt",
    "level": "a1",
-   "kind": "fragments"
+   "kind": "fragments",
+   "clips": 937
   },
   {
    "id": "en_a1_stories_1",
@@ -331,7 +367,8 @@
    "sha256": "7b2aa14a1274c869713e0e932025179092cb96c37e3df7c4a4345924f9215484",
    "url": "en_a1_stories_1.zip.txt",
    "level": "a1",
-   "kind": "stories"
+   "kind": "stories",
+   "clips": 855
   },
   {
    "id": "en_a1_dialogues",
@@ -340,7 +377,8 @@
    "sha256": "f7575e77b06c5cdaa2d0bee9d4f8010fc46c1fe1fbc1dc7afae9de4c733245ba",
    "url": "en_a1_dialogues.zip.txt",
    "level": "a1",
-   "kind": "dialogues"
+   "kind": "dialogues",
+   "clips": 136
   },
   {
    "id": "en_a1_stories_2",
@@ -349,7 +387,8 @@
    "sha256": "fabbb7d04985be9954ada258d960c5982bfeb20155905e67dc768413d0783ac1",
    "url": "en_a1_stories_2.zip.txt",
    "level": "a1",
-   "kind": "stories"
+   "kind": "stories",
+   "clips": 855
   },
   {
    "id": "ar_a2_teacher_1",
@@ -358,7 +397,8 @@
    "sha256": "16c3b0c4074f1e0fc073a264d7f76f07275b65ad8f8c6b85a5e10c1029f285b5",
    "url": "ar_a2_teacher_1.zip.txt",
    "level": "a2",
-   "kind": "teacher"
+   "kind": "teacher",
+   "clips": 1129
   },
   {
    "id": "ar_a2_teacher_2",
@@ -367,7 +407,8 @@
    "sha256": "ce71a962c8f586ea42293c1f8a28a25ce3ce11cb79e7b8bec683bd6461fb2edc",
    "url": "ar_a2_teacher_2.zip.txt",
    "level": "a2",
-   "kind": "teacher"
+   "kind": "teacher",
+   "clips": 1129
   },
   {
    "id": "ar_a2_teacher_3",
@@ -376,7 +417,8 @@
    "sha256": "eea99196c85bd2654dc2aa78317079c746050c687c61cefcceb97bbf20eea603",
    "url": "ar_a2_teacher_3.zip.txt",
    "level": "a2",
-   "kind": "teacher"
+   "kind": "teacher",
+   "clips": 1129
   },
   {
    "id": "ar_a2_teacher_4",
@@ -385,7 +427,8 @@
    "sha256": "cc75b17d0887e4536bfc59bdfa9ab698fa5d4a1149ba33a565ab432425eb0de5",
    "url": "ar_a2_teacher_4.zip.txt",
    "level": "a2",
-   "kind": "teacher"
+   "kind": "teacher",
+   "clips": 1127
   },
   {
    "id": "ar_a2_stories_1a",
@@ -395,7 +438,8 @@
    "url": "ar_a2_stories_1a.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "ar_a2_stories_1"
+   "source": "ar_a2_stories_1",
+   "clips": 271
   },
   {
    "id": "ar_a2_stories_1b",
@@ -405,7 +449,8 @@
    "url": "ar_a2_stories_1b.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "ar_a2_stories_1"
+   "source": "ar_a2_stories_1",
+   "clips": 249
   },
   {
    "id": "ar_a2_stories_1c",
@@ -415,7 +460,8 @@
    "url": "ar_a2_stories_1c.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "ar_a2_stories_1"
+   "source": "ar_a2_stories_1",
+   "clips": 268
   },
   {
    "id": "ar_a2_stories_1d",
@@ -425,7 +471,8 @@
    "url": "ar_a2_stories_1d.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "ar_a2_stories_1"
+   "source": "ar_a2_stories_1",
+   "clips": 249
   },
   {
    "id": "ar_a2_stories_2a",
@@ -435,7 +482,8 @@
    "url": "ar_a2_stories_2a.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "ar_a2_stories_2"
+   "source": "ar_a2_stories_2",
+   "clips": 247
   },
   {
    "id": "ar_a2_stories_2b",
@@ -445,7 +493,8 @@
    "url": "ar_a2_stories_2b.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "ar_a2_stories_2"
+   "source": "ar_a2_stories_2",
+   "clips": 259
   },
   {
    "id": "ar_a2_stories_2c",
@@ -455,7 +504,8 @@
    "url": "ar_a2_stories_2c.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "ar_a2_stories_2"
+   "source": "ar_a2_stories_2",
+   "clips": 234
   },
   {
    "id": "ar_a2_stories_2d",
@@ -465,7 +515,8 @@
    "url": "ar_a2_stories_2d.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "ar_a2_stories_2"
+   "source": "ar_a2_stories_2",
+   "clips": 264
   },
   {
    "id": "ar_a2_stories_2e",
@@ -475,7 +526,8 @@
    "url": "ar_a2_stories_2e.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "ar_a2_stories_2"
+   "source": "ar_a2_stories_2",
+   "clips": 33
   },
   {
    "id": "ar_a2_dialogues",
@@ -484,7 +536,8 @@
    "sha256": "0296bc29cda3e4471b91913219f62cd50d8bac40f2c2f02d3e048f3d557cb676",
    "url": "ar_a2_dialogues.zip.txt",
    "level": "a2",
-   "kind": "dialogues"
+   "kind": "dialogues",
+   "clips": 41
   },
   {
    "id": "en_a2_fragments_1",
@@ -494,7 +547,8 @@
    "url": "en_a2_fragments_1.zip.txt",
    "level": "a2",
    "kind": "fragments",
-   "source": "en_a2_fragments_1"
+   "source": "en_a2_fragments_1",
+   "clips": 1052
   },
   {
    "id": "en_a2_fragments_2",
@@ -504,7 +558,8 @@
    "url": "en_a2_fragments_2.zip.txt",
    "level": "a2",
    "kind": "fragments",
-   "source": "en_a2_fragments_2"
+   "source": "en_a2_fragments_2",
+   "clips": 1052
   },
   {
    "id": "en_a2_stories_1a",
@@ -514,7 +569,8 @@
    "url": "en_a2_stories_1a.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "en_a2_stories_1"
+   "source": "en_a2_stories_1",
+   "clips": 313
   },
   {
    "id": "en_a2_stories_1b",
@@ -524,7 +580,8 @@
    "url": "en_a2_stories_1b.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "en_a2_stories_1"
+   "source": "en_a2_stories_1",
+   "clips": 257
   },
   {
    "id": "en_a2_stories_1c",
@@ -534,7 +591,8 @@
    "url": "en_a2_stories_1c.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "en_a2_stories_1"
+   "source": "en_a2_stories_1",
+   "clips": 269
   },
   {
    "id": "en_a2_stories_1d",
@@ -544,7 +602,8 @@
    "url": "en_a2_stories_1d.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "en_a2_stories_1"
+   "source": "en_a2_stories_1",
+   "clips": 191
   },
   {
    "id": "en_a2_stories_2a",
@@ -554,7 +613,8 @@
    "url": "en_a2_stories_2a.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "en_a2_stories_2"
+   "source": "en_a2_stories_2",
+   "clips": 306
   },
   {
    "id": "en_a2_stories_2b",
@@ -564,7 +624,8 @@
    "url": "en_a2_stories_2b.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "en_a2_stories_2"
+   "source": "en_a2_stories_2",
+   "clips": 300
   },
   {
    "id": "en_a2_stories_2c",
@@ -574,7 +635,8 @@
    "url": "en_a2_stories_2c.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "en_a2_stories_2"
+   "source": "en_a2_stories_2",
+   "clips": 267
   },
   {
    "id": "en_a2_stories_2d",
@@ -584,7 +646,8 @@
    "url": "en_a2_stories_2d.zip.txt",
    "level": "a2",
    "kind": "stories",
-   "source": "en_a2_stories_2"
+   "source": "en_a2_stories_2",
+   "clips": 156
   },
   {
    "id": "en_a2_dialogues",
@@ -594,7 +657,8 @@
    "url": "en_a2_dialogues.zip.txt",
    "level": "a2",
    "kind": "dialogues",
-   "source": "en_a2_dialogues"
+   "source": "en_a2_dialogues",
+   "clips": 164
   },
   {
    "id": "ar_b1_teacher_1a",
@@ -604,7 +668,8 @@
    "url": "ar_b1_teacher_1a.zip.txt",
    "level": "b1",
    "kind": "teacher",
-   "source": "ar_b1_teacher_1"
+   "source": "ar_b1_teacher_1",
+   "clips": 1150
   },
   {
    "id": "ar_b1_teacher_1b",
@@ -614,7 +679,8 @@
    "url": "ar_b1_teacher_1b.zip.txt",
    "level": "b1",
    "kind": "teacher",
-   "source": "ar_b1_teacher_1"
+   "source": "ar_b1_teacher_1",
+   "clips": 84
   },
   {
    "id": "ar_b1_teacher_2a",
@@ -624,7 +690,8 @@
    "url": "ar_b1_teacher_2a.zip.txt",
    "level": "b1",
    "kind": "teacher",
-   "source": "ar_b1_teacher_2"
+   "source": "ar_b1_teacher_2",
+   "clips": 1179
   },
   {
    "id": "ar_b1_teacher_2b",
@@ -634,7 +701,8 @@
    "url": "ar_b1_teacher_2b.zip.txt",
    "level": "b1",
    "kind": "teacher",
-   "source": "ar_b1_teacher_2"
+   "source": "ar_b1_teacher_2",
+   "clips": 55
   },
   {
    "id": "ar_b1_teacher_3a",
@@ -644,7 +712,8 @@
    "url": "ar_b1_teacher_3a.zip.txt",
    "level": "b1",
    "kind": "teacher",
-   "source": "ar_b1_teacher_3"
+   "source": "ar_b1_teacher_3",
+   "clips": 1168
   },
   {
    "id": "ar_b1_teacher_3b",
@@ -654,7 +723,8 @@
    "url": "ar_b1_teacher_3b.zip.txt",
    "level": "b1",
    "kind": "teacher",
-   "source": "ar_b1_teacher_3"
+   "source": "ar_b1_teacher_3",
+   "clips": 66
   },
   {
    "id": "ar_b1_teacher_4a",
@@ -664,7 +734,8 @@
    "url": "ar_b1_teacher_4a.zip.txt",
    "level": "b1",
    "kind": "teacher",
-   "source": "ar_b1_teacher_4"
+   "source": "ar_b1_teacher_4",
+   "clips": 1177
   },
   {
    "id": "ar_b1_teacher_4b",
@@ -674,7 +745,8 @@
    "url": "ar_b1_teacher_4b.zip.txt",
    "level": "b1",
    "kind": "teacher",
-   "source": "ar_b1_teacher_4"
+   "source": "ar_b1_teacher_4",
+   "clips": 57
   },
   {
    "id": "ar_b1_stories_1a",
@@ -684,7 +756,8 @@
    "url": "ar_b1_stories_1a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_1"
+   "source": "ar_b1_stories_1",
+   "clips": 918
   },
   {
    "id": "ar_b1_stories_1b",
@@ -694,7 +767,8 @@
    "url": "ar_b1_stories_1b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_1"
+   "source": "ar_b1_stories_1",
+   "clips": 401
   },
   {
    "id": "ar_b1_stories_2a",
@@ -704,7 +778,8 @@
    "url": "ar_b1_stories_2a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_2"
+   "source": "ar_b1_stories_2",
+   "clips": 903
   },
   {
    "id": "ar_b1_stories_2b",
@@ -714,7 +789,8 @@
    "url": "ar_b1_stories_2b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_2"
+   "source": "ar_b1_stories_2",
+   "clips": 416
   },
   {
    "id": "ar_b1_stories_3a",
@@ -724,7 +800,8 @@
    "url": "ar_b1_stories_3a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_3"
+   "source": "ar_b1_stories_3",
+   "clips": 925
   },
   {
    "id": "ar_b1_stories_3b",
@@ -734,7 +811,8 @@
    "url": "ar_b1_stories_3b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_3"
+   "source": "ar_b1_stories_3",
+   "clips": 394
   },
   {
    "id": "ar_b1_stories_4a",
@@ -744,7 +822,8 @@
    "url": "ar_b1_stories_4a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_4"
+   "source": "ar_b1_stories_4",
+   "clips": 918
   },
   {
    "id": "ar_b1_stories_4b",
@@ -754,7 +833,8 @@
    "url": "ar_b1_stories_4b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_4"
+   "source": "ar_b1_stories_4",
+   "clips": 401
   },
   {
    "id": "ar_b1_stories_5a",
@@ -764,7 +844,8 @@
    "url": "ar_b1_stories_5a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_5"
+   "source": "ar_b1_stories_5",
+   "clips": 908
   },
   {
    "id": "ar_b1_stories_5b",
@@ -774,7 +855,8 @@
    "url": "ar_b1_stories_5b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_5"
+   "source": "ar_b1_stories_5",
+   "clips": 411
   },
   {
    "id": "ar_b1_stories_6a",
@@ -784,7 +866,8 @@
    "url": "ar_b1_stories_6a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_6"
+   "source": "ar_b1_stories_6",
+   "clips": 923
   },
   {
    "id": "ar_b1_stories_6b",
@@ -794,7 +877,8 @@
    "url": "ar_b1_stories_6b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_6"
+   "source": "ar_b1_stories_6",
+   "clips": 380
   },
   {
    "id": "ar_b1_stories_7a",
@@ -804,7 +888,8 @@
    "url": "ar_b1_stories_7a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_7"
+   "source": "ar_b1_stories_7",
+   "clips": 934
   },
   {
    "id": "ar_b1_stories_7b",
@@ -814,7 +899,8 @@
    "url": "ar_b1_stories_7b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_7"
+   "source": "ar_b1_stories_7",
+   "clips": 400
   },
   {
    "id": "ar_b1_stories_8a",
@@ -824,7 +910,8 @@
    "url": "ar_b1_stories_8a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_8"
+   "source": "ar_b1_stories_8",
+   "clips": 919
   },
   {
    "id": "ar_b1_stories_8b",
@@ -834,7 +921,8 @@
    "url": "ar_b1_stories_8b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_8"
+   "source": "ar_b1_stories_8",
+   "clips": 413
   },
   {
    "id": "en_b1_fragments_1",
@@ -844,7 +932,8 @@
    "url": "en_b1_fragments_1.zip.txt",
    "level": "b1",
    "kind": "fragments",
-   "source": "en_b1_fragments_1"
+   "source": "en_b1_fragments_1",
+   "clips": 1340
   },
   {
    "id": "ar_b1_dialogues",
@@ -854,7 +943,8 @@
    "url": "ar_b1_dialogues.zip.txt",
    "level": "b1",
    "kind": "dialogues",
-   "source": "ar_b1_dialogues"
+   "source": "ar_b1_dialogues",
+   "clips": 3
   },
   {
    "id": "en_b1_fragments_2",
@@ -864,7 +954,8 @@
    "url": "en_b1_fragments_2.zip.txt",
    "level": "b1",
    "kind": "fragments",
-   "source": "en_b1_fragments_2"
+   "source": "en_b1_fragments_2",
+   "clips": 1340
   },
   {
    "id": "en_b1_fragments_3",
@@ -874,7 +965,8 @@
    "url": "en_b1_fragments_3.zip.txt",
    "level": "b1",
    "kind": "fragments",
-   "source": "en_b1_fragments_3"
+   "source": "en_b1_fragments_3",
+   "clips": 1338
   },
   {
    "id": "ar_b1_stories_6c",
@@ -884,7 +976,8 @@
    "url": "ar_b1_stories_6c.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "ar_b1_stories_6"
+   "source": "ar_b1_stories_6",
+   "clips": 31
   },
   {
    "id": "en_b1_stories_1a",
@@ -894,7 +987,8 @@
    "url": "en_b1_stories_1a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_1"
+   "source": "en_b1_stories_1",
+   "clips": 946
   },
   {
    "id": "en_b1_stories_1b",
@@ -904,7 +998,8 @@
    "url": "en_b1_stories_1b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_1"
+   "source": "en_b1_stories_1",
+   "clips": 354
   },
   {
    "id": "en_b1_stories_1c",
@@ -914,7 +1009,8 @@
    "url": "en_b1_stories_1c.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_1"
+   "source": "en_b1_stories_1",
+   "clips": 17
   },
   {
    "id": "en_b1_stories_2a",
@@ -924,7 +1020,8 @@
    "url": "en_b1_stories_2a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_2"
+   "source": "en_b1_stories_2",
+   "clips": 921
   },
   {
    "id": "en_b1_stories_2b",
@@ -934,7 +1031,8 @@
    "url": "en_b1_stories_2b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_2"
+   "source": "en_b1_stories_2",
+   "clips": 396
   },
   {
    "id": "en_b1_stories_3a",
@@ -944,7 +1042,8 @@
    "url": "en_b1_stories_3a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_3"
+   "source": "en_b1_stories_3",
+   "clips": 932
   },
   {
    "id": "en_b1_stories_3b",
@@ -954,7 +1053,8 @@
    "url": "en_b1_stories_3b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_3"
+   "source": "en_b1_stories_3",
+   "clips": 384
   },
   {
    "id": "en_b1_stories_4a",
@@ -964,7 +1064,8 @@
    "url": "en_b1_stories_4a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_4"
+   "source": "en_b1_stories_4",
+   "clips": 954
   },
   {
    "id": "en_b1_stories_4b",
@@ -974,7 +1075,8 @@
    "url": "en_b1_stories_4b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_4"
+   "source": "en_b1_stories_4",
+   "clips": 363
   },
   {
    "id": "en_b1_stories_5a",
@@ -984,7 +1086,8 @@
    "url": "en_b1_stories_5a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_5"
+   "source": "en_b1_stories_5",
+   "clips": 926
   },
   {
    "id": "en_b1_stories_5b",
@@ -994,7 +1097,8 @@
    "url": "en_b1_stories_5b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_5"
+   "source": "en_b1_stories_5",
+   "clips": 391
   },
   {
    "id": "en_b1_stories_6a",
@@ -1004,7 +1108,8 @@
    "url": "en_b1_stories_6a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_6"
+   "source": "en_b1_stories_6",
+   "clips": 917
   },
   {
    "id": "en_b1_stories_6b",
@@ -1014,7 +1119,8 @@
    "url": "en_b1_stories_6b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_6"
+   "source": "en_b1_stories_6",
+   "clips": 400
   },
   {
    "id": "en_b1_stories_7a",
@@ -1024,7 +1130,8 @@
    "url": "en_b1_stories_7a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_7"
+   "source": "en_b1_stories_7",
+   "clips": 931
   },
   {
    "id": "en_b1_stories_7b",
@@ -1034,7 +1141,8 @@
    "url": "en_b1_stories_7b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_7"
+   "source": "en_b1_stories_7",
+   "clips": 386
   },
   {
    "id": "en_b1_stories_8a",
@@ -1044,7 +1152,8 @@
    "url": "en_b1_stories_8a.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_8"
+   "source": "en_b1_stories_8",
+   "clips": 913
   },
   {
    "id": "en_b1_stories_8b",
@@ -1054,7 +1163,8 @@
    "url": "en_b1_stories_8b.zip.txt",
    "level": "b1",
    "kind": "stories",
-   "source": "en_b1_stories_8"
+   "source": "en_b1_stories_8",
+   "clips": 404
   },
   {
    "id": "en_b1_dialogues",
@@ -1064,7 +1174,8 @@
    "url": "en_b1_dialogues.zip.txt",
    "level": "b1",
    "kind": "dialogues",
-   "source": "en_b1_dialogues"
+   "source": "en_b1_dialogues",
+   "clips": 12
   },
   {
    "id": "en_b2_fragments_1a",
@@ -1074,7 +1185,8 @@
    "url": "en_b2_fragments_1a.zip.txt",
    "level": "b2",
    "kind": "fragments",
-   "source": "en_b2_fragments_1"
+   "source": "en_b2_fragments_1",
+   "clips": 929
   },
   {
    "id": "en_b2_fragments_1b",
@@ -1084,7 +1196,8 @@
    "url": "en_b2_fragments_1b.zip.txt",
    "level": "b2",
    "kind": "fragments",
-   "source": "en_b2_fragments_1"
+   "source": "en_b2_fragments_1",
+   "clips": 361
   },
   {
    "id": "en_b2_fragments_2a",
@@ -1094,7 +1207,8 @@
    "url": "en_b2_fragments_2a.zip.txt",
    "level": "b2",
    "kind": "fragments",
-   "source": "en_b2_fragments_2"
+   "source": "en_b2_fragments_2",
+   "clips": 881
   },
   {
    "id": "en_b2_fragments_2b",
@@ -1104,7 +1218,8 @@
    "url": "en_b2_fragments_2b.zip.txt",
    "level": "b2",
    "kind": "fragments",
-   "source": "en_b2_fragments_2"
+   "source": "en_b2_fragments_2",
+   "clips": 409
   },
   {
    "id": "en_b2_fragments_3a",
@@ -1114,7 +1229,8 @@
    "url": "en_b2_fragments_3a.zip.txt",
    "level": "b2",
    "kind": "fragments",
-   "source": "en_b2_fragments_3"
+   "source": "en_b2_fragments_3",
+   "clips": 477
   },
   {
    "id": "en_b2_fragments_3b",
@@ -1124,7 +1240,8 @@
    "url": "en_b2_fragments_3b.zip.txt",
    "level": "b2",
    "kind": "fragments",
-   "source": "en_b2_fragments_3"
+   "source": "en_b2_fragments_3",
+   "clips": 813
   },
   {
    "id": "en_b2_stories_1a",
@@ -1134,7 +1251,8 @@
    "url": "en_b2_stories_1a.zip.txt",
    "level": "b2",
    "kind": "stories",
-   "source": "en_b2_stories_1"
+   "source": "en_b2_stories_1",
+   "clips": 492
   },
   {
    "id": "en_b2_stories_1b",
@@ -1144,7 +1262,8 @@
    "url": "en_b2_stories_1b.zip.txt",
    "level": "b2",
    "kind": "stories",
-   "source": "en_b2_stories_1"
+   "source": "en_b2_stories_1",
+   "clips": 492
   },
   {
    "id": "en_b2_stories_1c",
@@ -1154,7 +1273,8 @@
    "url": "en_b2_stories_1c.zip.txt",
    "level": "b2",
    "kind": "stories",
-   "source": "en_b2_stories_1"
+   "source": "en_b2_stories_1",
+   "clips": 503
   },
   {
    "id": "en_b2_stories_1d",
@@ -1164,7 +1284,8 @@
    "url": "en_b2_stories_1d.zip.txt",
    "level": "b2",
    "kind": "stories",
-   "source": "en_b2_stories_1"
+   "source": "en_b2_stories_1",
+   "clips": 11
   },
   {
    "id": "en_b2_stories_2a",
@@ -1174,7 +1295,8 @@
    "url": "en_b2_stories_2a.zip.txt",
    "level": "b2",
    "kind": "stories",
-   "source": "en_b2_stories_2"
+   "source": "en_b2_stories_2",
+   "clips": 744
   },
   {
    "id": "en_b2_stories_2b",
@@ -1184,7 +1306,8 @@
    "url": "en_b2_stories_2b.zip.txt",
    "level": "b2",
    "kind": "stories",
-   "source": "en_b2_stories_2"
+   "source": "en_b2_stories_2",
+   "clips": 754
   },
   {
    "id": "en_b2_stories_3a",
@@ -1194,7 +1317,8 @@
    "url": "en_b2_stories_3a.zip.txt",
    "level": "b2",
    "kind": "stories",
-   "source": "en_b2_stories_3"
+   "source": "en_b2_stories_3",
+   "clips": 743
   },
   {
    "id": "en_b2_stories_3b",
@@ -1204,7 +1328,8 @@
    "url": "en_b2_stories_3b.zip.txt",
    "level": "b2",
    "kind": "stories",
-   "source": "en_b2_stories_3"
+   "source": "en_b2_stories_3",
+   "clips": 755
   },
   {
    "id": "en_b2_stories_4a",
@@ -1214,7 +1339,8 @@
    "url": "en_b2_stories_4a.zip.txt",
    "level": "b2",
    "kind": "stories",
-   "source": "en_b2_stories_4"
+   "source": "en_b2_stories_4",
+   "clips": 745
   },
   {
    "id": "en_b2_stories_4b",
@@ -1224,7 +1350,8 @@
    "url": "en_b2_stories_4b.zip.txt",
    "level": "b2",
    "kind": "stories",
-   "source": "en_b2_stories_4"
+   "source": "en_b2_stories_4",
+   "clips": 751
   },
   {
    "id": "en_b2_dialogues",
@@ -1234,7 +1361,8 @@
    "url": "en_b2_dialogues.zip.txt",
    "level": "b2",
    "kind": "dialogues",
-   "source": "en_b2_dialogues"
+   "source": "en_b2_dialogues",
+   "clips": 4
   },
   {
    "id": "en_c1_fragments_1a",
@@ -1244,7 +1372,8 @@
    "url": "en_c1_fragments_1a.zip.txt",
    "level": "c1",
    "kind": "fragments",
-   "source": "en_c1_fragments_1"
+   "source": "en_c1_fragments_1",
+   "clips": 493
   },
   {
    "id": "en_c1_fragments_1b",
@@ -1254,7 +1383,8 @@
    "url": "en_c1_fragments_1b.zip.txt",
    "level": "c1",
    "kind": "fragments",
-   "source": "en_c1_fragments_1"
+   "source": "en_c1_fragments_1",
+   "clips": 651
   },
   {
    "id": "en_c1_fragments_2a",
@@ -1264,7 +1394,8 @@
    "url": "en_c1_fragments_2a.zip.txt",
    "level": "c1",
    "kind": "fragments",
-   "source": "en_c1_fragments_2"
+   "source": "en_c1_fragments_2",
+   "clips": 497
   },
   {
    "id": "en_c1_fragments_2b",
@@ -1274,7 +1405,8 @@
    "url": "en_c1_fragments_2b.zip.txt",
    "level": "c1",
    "kind": "fragments",
-   "source": "en_c1_fragments_2"
+   "source": "en_c1_fragments_2",
+   "clips": 645
   },
   {
    "id": "en_c1_fragments_2c",
@@ -1284,7 +1416,8 @@
    "url": "en_c1_fragments_2c.zip.txt",
    "level": "c1",
    "kind": "fragments",
-   "source": "en_c1_fragments_2"
+   "source": "en_c1_fragments_2",
+   "clips": 2
   },
   {
    "id": "en_c1_fragments_3a",
@@ -1294,7 +1427,8 @@
    "url": "en_c1_fragments_3a.zip.txt",
    "level": "c1",
    "kind": "fragments",
-   "source": "en_c1_fragments_3"
+   "source": "en_c1_fragments_3",
+   "clips": 483
   },
   {
    "id": "en_c1_fragments_3b",
@@ -1304,7 +1438,8 @@
    "url": "en_c1_fragments_3b.zip.txt",
    "level": "c1",
    "kind": "fragments",
-   "source": "en_c1_fragments_3"
+   "source": "en_c1_fragments_3",
+   "clips": 660
   },
   {
    "id": "en_c1_stories_1a",
@@ -1314,7 +1449,8 @@
    "url": "en_c1_stories_1a.zip.txt",
    "level": "c1",
    "kind": "stories",
-   "source": "en_c1_stories_1"
+   "source": "en_c1_stories_1",
+   "clips": 646
   },
   {
    "id": "en_c1_stories_1b",
@@ -1324,7 +1460,8 @@
    "url": "en_c1_stories_1b.zip.txt",
    "level": "c1",
    "kind": "stories",
-   "source": "en_c1_stories_1"
+   "source": "en_c1_stories_1",
+   "clips": 647
   },
   {
    "id": "en_c1_stories_2a",
@@ -1334,7 +1471,8 @@
    "url": "en_c1_stories_2a.zip.txt",
    "level": "c1",
    "kind": "stories",
-   "source": "en_c1_stories_2"
+   "source": "en_c1_stories_2",
+   "clips": 644
   },
   {
    "id": "en_c1_stories_2b",
@@ -1344,7 +1482,8 @@
    "url": "en_c1_stories_2b.zip.txt",
    "level": "c1",
    "kind": "stories",
-   "source": "en_c1_stories_2"
+   "source": "en_c1_stories_2",
+   "clips": 649
   },
   {
    "id": "en_c1_stories_3a",
@@ -1354,7 +1493,8 @@
    "url": "en_c1_stories_3a.zip.txt",
    "level": "c1",
    "kind": "stories",
-   "source": "en_c1_stories_3"
+   "source": "en_c1_stories_3",
+   "clips": 644
   },
   {
    "id": "en_c1_stories_3b",
@@ -1364,7 +1504,8 @@
    "url": "en_c1_stories_3b.zip.txt",
    "level": "c1",
    "kind": "stories",
-   "source": "en_c1_stories_3"
+   "source": "en_c1_stories_3",
+   "clips": 649
   },
   {
    "id": "en_c1_stories_4a",
@@ -1374,7 +1515,8 @@
    "url": "en_c1_stories_4a.zip.txt",
    "level": "c1",
    "kind": "stories",
-   "source": "en_c1_stories_4"
+   "source": "en_c1_stories_4",
+   "clips": 643
   },
   {
    "id": "en_c1_stories_4b",
@@ -1384,7 +1526,8 @@
    "url": "en_c1_stories_4b.zip.txt",
    "level": "c1",
    "kind": "stories",
-   "source": "en_c1_stories_4"
+   "source": "en_c1_stories_4",
+   "clips": 647
   },
   {
    "id": "en_c2_fragments_1a",
@@ -1394,7 +1537,8 @@
    "url": "en_c2_fragments_1a.zip.txt",
    "level": "c2",
    "kind": "fragments",
-   "source": "en_c2_fragments_1"
+   "source": "en_c2_fragments_1",
+   "clips": 700
   },
   {
    "id": "en_c2_fragments_1b",
@@ -1404,7 +1548,8 @@
    "url": "en_c2_fragments_1b.zip.txt",
    "level": "c2",
    "kind": "fragments",
-   "source": "en_c2_fragments_1"
+   "source": "en_c2_fragments_1",
+   "clips": 342
   },
   {
    "id": "en_c2_fragments_2a",
@@ -1414,7 +1559,8 @@
    "url": "en_c2_fragments_2a.zip.txt",
    "level": "c2",
    "kind": "fragments",
-   "source": "en_c2_fragments_2"
+   "source": "en_c2_fragments_2",
+   "clips": 695
   },
   {
    "id": "en_c2_fragments_2b",
@@ -1424,7 +1570,8 @@
    "url": "en_c2_fragments_2b.zip.txt",
    "level": "c2",
    "kind": "fragments",
-   "source": "en_c2_fragments_2"
+   "source": "en_c2_fragments_2",
+   "clips": 347
   },
   {
    "id": "en_c2_fragments_3a",
@@ -1434,7 +1581,8 @@
    "url": "en_c2_fragments_3a.zip.txt",
    "level": "c2",
    "kind": "fragments",
-   "source": "en_c2_fragments_3"
+   "source": "en_c2_fragments_3",
+   "clips": 665
   },
   {
    "id": "en_c2_fragments_3b",
@@ -1444,7 +1592,8 @@
    "url": "en_c2_fragments_3b.zip.txt",
    "level": "c2",
    "kind": "fragments",
-   "source": "en_c2_fragments_3"
+   "source": "en_c2_fragments_3",
+   "clips": 377
   },
   {
    "id": "en_c2_stories_a",
@@ -1454,7 +1603,8 @@
    "url": "en_c2_stories_a.zip.txt",
    "level": "c2",
    "kind": "stories",
-   "source": "en_c2_stories"
+   "source": "en_c2_stories",
+   "clips": 464
   },
   {
    "id": "en_c2_stories_b",
@@ -1464,7 +1614,8 @@
    "url": "en_c2_stories_b.zip.txt",
    "level": "c2",
    "kind": "stories",
-   "source": "en_c2_stories"
+   "source": "en_c2_stories",
+   "clips": 464
   },
   {
    "id": "en_c2_stories_c",
@@ -1474,7 +1625,128 @@
    "url": "en_c2_stories_c.zip.txt",
    "level": "c2",
    "kind": "stories",
-   "source": "en_c2_stories"
+   "source": "en_c2_stories",
+   "clips": 476
+  },
+  {
+   "id": "cur_a1_ar",
+   "title_ar": "أصوات المنهج — a1 (عربي)",
+   "size": 742256,
+   "sha256": "45e5216c18e20d799c9184eeebbb44793b769dad4b847c647f73856f479341df",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-curriculum-v1/cur-a1-ar.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 54,
+   "lang": "ar",
+   "source": "curriculum"
+  },
+  {
+   "id": "cur_a1_en",
+   "title_ar": "أصوات المنهج — a1 (إنجليزي)",
+   "size": 11320542,
+   "sha256": "759ef40682bd6b0907d54e4c6844054d3fd41ce225b0f71969435c4205900177",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-curriculum-v1/cur-a1-en.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 1908,
+   "lang": "en",
+   "source": "curriculum"
+  },
+  {
+   "id": "cur_a2_ar",
+   "title_ar": "أصوات المنهج — a2 (عربي)",
+   "size": 273372,
+   "sha256": "b7f068b28f3fe09f5db9c530723947f1f9bb3a895bbda75bb9cf34d867ab48c5",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-curriculum-v1/cur-a2-ar.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 21,
+   "lang": "ar",
+   "source": "curriculum"
+  },
+  {
+   "id": "cur_a2_en",
+   "title_ar": "أصوات المنهج — a2 (إنجليزي)",
+   "size": 15919198,
+   "sha256": "23f1f0fbf252cd772e8b48b3f64eb38096dce2ee65b146377b561d9d0ca0a863",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-curriculum-v1/cur-a2-en.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 2384,
+   "lang": "en",
+   "source": "curriculum"
+  },
+  {
+   "id": "cur_b1_en",
+   "title_ar": "أصوات المنهج — b1 (إنجليزي)",
+   "size": 20441712,
+   "sha256": "1749a813bead2d83f7aa2ebb49a337d9be48894aab752bb18461abde8aefe72f",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-curriculum-v1/cur-b1-en.zip",
+   "level": "b1",
+   "kind": "lesson",
+   "clips": 2272,
+   "lang": "en",
+   "source": "curriculum"
+  },
+  {
+   "id": "cur_b2_ar",
+   "title_ar": "أصوات المنهج — b2 (عربي)",
+   "size": 13510495,
+   "sha256": "546f566f7740b2ec6a992f1b1fca25290de1208ec8b1708c280cad14dd2cb14e",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-curriculum-v1/cur-b2-ar.zip",
+   "level": "b2",
+   "kind": "lesson",
+   "clips": 899,
+   "lang": "ar",
+   "source": "curriculum"
+  },
+  {
+   "id": "cur_b2_en",
+   "title_ar": "أصوات المنهج — b2 (إنجليزي)",
+   "size": 5061832,
+   "sha256": "33f587c54fb64ce26839ce43aedd72f83a19b47e5f3a63c6dcd10a9efcf986ed",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-curriculum-v1/cur-b2-en.zip",
+   "level": "b2",
+   "kind": "lesson",
+   "clips": 398,
+   "lang": "en",
+   "source": "curriculum"
+  },
+  {
+   "id": "cur_extra_en",
+   "title_ar": "أصوات المنهج — extra (إنجليزي)",
+   "size": 689820,
+   "sha256": "c6e7a5d6a17338699dddc27c75d7fb33bd69c0ca3ff89711b7a15050cfa8df0c",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-curriculum-v1/cur-extra-en.zip",
+   "level": "extra",
+   "kind": "lesson",
+   "clips": 52,
+   "lang": "en",
+   "source": "curriculum"
+  },
+  {
+   "id": "cur_pre_a1_ar",
+   "title_ar": "أصوات المنهج — pre_a1 (عربي)",
+   "size": 565659,
+   "sha256": "039741d7137ebc48ae37a2ea3e36938f5400060c6277a559ac7bbf5d3fc45e7d",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-curriculum-v1/cur-pre_a1-ar.zip",
+   "level": "pre_a1",
+   "kind": "lesson",
+   "clips": 52,
+   "lang": "ar",
+   "source": "curriculum"
+  },
+  {
+   "id": "cur_pre_a1_en",
+   "title_ar": "أصوات المنهج — pre_a1 (إنجليزي)",
+   "size": 1368097,
+   "sha256": "cb915c551bacaf8cc41edc7dbc86b4f32b28163c66193359a1880b3f43254abc",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-curriculum-v1/cur-pre_a1-en.zip",
+   "level": "pre_a1",
+   "kind": "lesson",
+   "clips": 186,
+   "lang": "en",
+   "source": "curriculum"
   }
  ]
 }
