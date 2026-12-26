@@ -4617,6 +4617,16 @@
    "level": "c1",
    "kind": "lesson",
    "clips": 18
+  },
+  {
+   "id": "cur_c1_en_0229-0246",
+   "title_ar": "أصوات C1 إنجليزي — دفعة 0229–0246",
+   "size": 305690,
+   "sha256": "4acfd094edd9d6c220f2b14de5f16d4df804fb0e4a4d125abf905aeab89973e0",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-c1-v1/cur_c1_en_0229-0246_S.zip",
+   "level": "c1",
+   "kind": "lesson",
+   "clips": 18
   }
  ]
 }
