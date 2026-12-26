@@ -2367,6 +2367,606 @@
    "level": "a1",
    "kind": "lesson",
    "clips": 28
+  },
+  {
+   "id": "cur_01657-01684",
+   "title_ar": "أصوات المنهج الجديد — 01657-01684",
+   "size": 146730,
+   "sha256": "8fad8b2af01d7897d33fc3fc2201125ea6982580903dd7bc49c69d32f9d7b8de",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_01657-01684.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_01685-01712",
+   "title_ar": "أصوات المنهج الجديد — 01685-01712",
+   "size": 149358,
+   "sha256": "8e9d1d54d38b9846f33caf2bb804e9aaaba756484f22b43d3208f39eaba9d6e6",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_01685-01712.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_01713-01740",
+   "title_ar": "أصوات المنهج الجديد — 01713-01740",
+   "size": 174230,
+   "sha256": "c94680a8533fd2d1b05129bb8247a6de43e5193001d54f27cfab4d9cc4e2500b",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_01713-01740.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_01741-01768",
+   "title_ar": "أصوات المنهج الجديد — 01741-01768",
+   "size": 156734,
+   "sha256": "fbe6cfb7452f0af24a4acd6581b52c6ed36e657bdfc92ea7d2a03e049b67ae7f",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_01741-01768.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_01769-01796",
+   "title_ar": "أصوات المنهج الجديد — 01769-01796",
+   "size": 154640,
+   "sha256": "d573f45b75a9ece90840c1d5d67994aa23e88fbfe310fff2724b320ae937845f",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_01769-01796.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_01797-01824",
+   "title_ar": "أصوات المنهج الجديد — 01797-01824",
+   "size": 144510,
+   "sha256": "20ad50af530c051eeea99659bc6c7ac537f84f8fdbb3c0771a5f244cc89f4c0e",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_01797-01824.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_01825-01852",
+   "title_ar": "أصوات المنهج الجديد — 01825-01852",
+   "size": 206680,
+   "sha256": "457ab4a5353312205a8d979a62b663fdab0ca9b4624831d146172ccfe54270b6",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_01825-01852.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_01853-01880",
+   "title_ar": "أصوات المنهج الجديد — 01853-01880",
+   "size": 147513,
+   "sha256": "938f039cb2ace2f8672e9943506db426d2b8fd17b0b33e4229796d4678428f9a",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_01853-01880.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_01881-01908",
+   "title_ar": "أصوات المنهج الجديد — 01881-01908",
+   "size": 173788,
+   "sha256": "ac095faa5906d50471e02dea3c73dc9028c137f604c0ce0a478972ac77f49db7",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_01881-01908.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_01909-01936",
+   "title_ar": "أصوات المنهج الجديد — 01909-01936",
+   "size": 149650,
+   "sha256": "ef966009a6de53cf1218373888184ba46adf01e35add7623dc1cdf09cce1a734",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_01909-01936.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_01937-01964",
+   "title_ar": "أصوات المنهج الجديد — 01937-01964",
+   "size": 174875,
+   "sha256": "7bf5f9efa1bdaff17e5c294f0b3a7fc381865432ecb3ee70ba513305eb37a426",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_01937-01964.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_01965-01992",
+   "title_ar": "أصوات المنهج الجديد — 01965-01992",
+   "size": 148945,
+   "sha256": "edcb9fdea955e97dcbf905b1997aa2ecb6de8557cae1509e1a1e6ee8a44b98c0",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_01965-01992.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_01993-02020",
+   "title_ar": "أصوات المنهج الجديد — 01993-02020",
+   "size": 143401,
+   "sha256": "45eb41e97aa5865c71567ba4c53b947bc5b8cade78d4b7221a6b2043fadef634",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_01993-02020.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_02021-02048",
+   "title_ar": "أصوات المنهج الجديد — 02021-02048",
+   "size": 165770,
+   "sha256": "93c0bbe51ac727c0e4dbf8329bccf6333a085c54d7708f985ddb0d6c2e2652fc",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02021-02048.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_02049-02076",
+   "title_ar": "أصوات المنهج الجديد — 02049-02076",
+   "size": 208918,
+   "sha256": "876f602c4d47b7a17be81cee6065c2ad1b032e85c9e237d85dd167c2c7d2f61e",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02049-02076.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_02077-02104",
+   "title_ar": "أصوات المنهج الجديد — 02077-02104",
+   "size": 161143,
+   "sha256": "a1f11052334bd1ce5f957bc6f5b9382883cdaa2d73cb83f31731742aab1d0882",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02077-02104.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_02105-02132",
+   "title_ar": "أصوات المنهج الجديد — 02105-02132",
+   "size": 131257,
+   "sha256": "c3963c309c9698d4425c011fd4470de8431a818cc32bac92257b96c72a43661f",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02105-02132.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_02133-02160",
+   "title_ar": "أصوات المنهج الجديد — 02133-02160",
+   "size": 165977,
+   "sha256": "6d629596d0ef7d1d816d9da9f7465115b53bb71765d3831bd56848611840ee49",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02133-02160.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_02161-02188",
+   "title_ar": "أصوات المنهج الجديد — 02161-02188",
+   "size": 172999,
+   "sha256": "42b783ee76e3fbf22a9587bf725ca06184d3d9ad73ea866c3884ade12802f2f8",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02161-02188.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 28
+  },
+  {
+   "id": "cur_02189-02200",
+   "title_ar": "أصوات المنهج الجديد — 02189-02200",
+   "size": 68547,
+   "sha256": "0c0bbe024e4b7ae4571d822e1d059e89ab2521e99fd1d759a8c39f82238d73d2",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02189-02200.zip",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 12
+  },
+  {
+   "id": "cur_02205-02287_S",
+   "title_ar": "أصوات المنهج الجديد — 02205-02287_S",
+   "size": 273372,
+   "sha256": "f584055e60cfaf86bdf3e2a7bee8836c7f75f19da02f270e97e75204baa74ce2",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02205-02287_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 21
+  },
+  {
+   "id": "cur_02288-02356_S",
+   "title_ar": "أصوات المنهج الجديد — 02288-02356_S",
+   "size": 368097,
+   "sha256": "3f4394209365a123f7d38d7468f948405a1a9230bb0bcaa165345a2ec147588f",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02288-02356_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 64
+  },
+  {
+   "id": "cur_02357-02404_S",
+   "title_ar": "أصوات المنهج الجديد — 02357-02404_S",
+   "size": 301461,
+   "sha256": "83c4879e6b850b8b11cfddd148094e64c8e02d102ae5897147b2fbdc3691b1b1",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02357-02404_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 46
+  },
+  {
+   "id": "cur_02405-02428_S",
+   "title_ar": "أصوات المنهج الجديد — 02405-02428_S",
+   "size": 148565,
+   "sha256": "174d08389e441c80cbb23662ae57facf0979ae2fff6ac355257d7b37d342b313",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02405-02428_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 23
+  },
+  {
+   "id": "cur_02429-02452_S",
+   "title_ar": "أصوات المنهج الجديد — 02429-02452_S",
+   "size": 168029,
+   "sha256": "3a058719808bf7a66a459bf1a15f3f09d9c37b9ff6de743b0ee20347be8a2fa8",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02429-02452_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 22
+  },
+  {
+   "id": "cur_02453-02476_S",
+   "title_ar": "أصوات المنهج الجديد — 02453-02476_S",
+   "size": 140714,
+   "sha256": "7afafd483c289aec129f4837a55878ad77c7d0af7b397d470a2a94f0f873adce",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02453-02476_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 24
+  },
+  {
+   "id": "cur_02477-02500_S",
+   "title_ar": "أصوات المنهج الجديد — 02477-02500_S",
+   "size": 144328,
+   "sha256": "9c896eb66bef2563943b02e58de0d30a43f13959c7fed041b6ba88247193eb6c",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02477-02500_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 24
+  },
+  {
+   "id": "cur_02501-02524_S",
+   "title_ar": "أصوات المنهج الجديد — 02501-02524_S",
+   "size": 140852,
+   "sha256": "274e37ffbbca05cbf87ecb6870f64b4eddd7610f05c601730d7aee55235b516e",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02501-02524_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 24
+  },
+  {
+   "id": "cur_02525-02557_S",
+   "title_ar": "أصوات المنهج الجديد — 02525-02557_S",
+   "size": 209707,
+   "sha256": "31848a0b6004352753b4375ba1924c2bd2a9422c5903e9c9eca7b747d9805b44",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02525-02557_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 30
+  },
+  {
+   "id": "cur_02558-02587_S",
+   "title_ar": "أصوات المنهج الجديد — 02558-02587_S",
+   "size": 174585,
+   "sha256": "03721e516039b2f72916cee1a9dc1cd71b18f1bccf31e1fa909ecf0b29b6b43c",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02558-02587_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 30
+  },
+  {
+   "id": "cur_02588-02617_S",
+   "title_ar": "أصوات المنهج الجديد — 02588-02617_S",
+   "size": 175301,
+   "sha256": "1bfbc01e8b9536d04893ec12c7eb2785b1335f9d90593fba91f44fa70e67df74",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02588-02617_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 30
+  },
+  {
+   "id": "cur_02618-02648_S",
+   "title_ar": "أصوات المنهج الجديد — 02618-02648_S",
+   "size": 151625,
+   "sha256": "578cfc19b39725a75e5c1a73170d18b2f735af53af3a578596246b94d911c15b",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02618-02648_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 30
+  },
+  {
+   "id": "cur_02649-02678_S",
+   "title_ar": "أصوات المنهج الجديد — 02649-02678_S",
+   "size": 165214,
+   "sha256": "cc65865ab44da54568130bd8804341cee8314f56a58a3b784d283eb0ff7d824c",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02649-02678_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 30
+  },
+  {
+   "id": "cur_02679-02709_S",
+   "title_ar": "أصوات المنهج الجديد — 02679-02709_S",
+   "size": 244155,
+   "sha256": "3b4c993535f146fc803f543ea5a8d338c4d2b961688b2d3e1d54fd7aa4ba146f",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02679-02709_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 30
+  },
+  {
+   "id": "cur_02710-02741_S",
+   "title_ar": "أصوات المنهج الجديد — 02710-02741_S",
+   "size": 208192,
+   "sha256": "296c3f33d2ec3643d115b475d908e89c08f33490513db9a8062a1e73584df259",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02710-02741_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 30
+  },
+  {
+   "id": "cur_02743-02773_S",
+   "title_ar": "أصوات المنهج الجديد — 02743-02773_S",
+   "size": 184253,
+   "sha256": "0e4adc23cc0a8833802b0ff6356116362de5486dea5f036027d6e78d5dd5b3a9",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02743-02773_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 30
+  },
+  {
+   "id": "cur_02775-02804_S",
+   "title_ar": "أصوات المنهج الجديد — 02775-02804_S",
+   "size": 183145,
+   "sha256": "12fafabcc242f6497e844eb5faa26255cba7909d405810af2672461056371613",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02775-02804_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 30
+  },
+  {
+   "id": "cur_02805-02834_S",
+   "title_ar": "أصوات المنهج الجديد — 02805-02834_S",
+   "size": 275971,
+   "sha256": "beee21a094889949fd2a4c1b2d5602a6a1c51218759d6d11c834f4d709cbc561",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02805-02834_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 30
+  },
+  {
+   "id": "cur_02835-02867_S",
+   "title_ar": "أصوات المنهج الجديد — 02835-02867_S",
+   "size": 145737,
+   "sha256": "212e21c0f4fc3cfe7acc1a97718b14ea14b88dcb0adc61d79dad17bde1fbf44d",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02835-02867_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 30
+  },
+  {
+   "id": "cur_02868-02897_S",
+   "title_ar": "أصوات المنهج الجديد — 02868-02897_S",
+   "size": 160187,
+   "sha256": "19de08a08aa150277fb32653eba3cf5d6e9df6455825f137bf4eff3de251a8c7",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02868-02897_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 30
+  },
+  {
+   "id": "cur_02898-02959_S",
+   "title_ar": "أصوات المنهج الجديد — 02898-02959_S",
+   "size": 378953,
+   "sha256": "8c72e258493e8536e2d034e3f30a61fe0e0c363c6aa507fa9f08be16e7e8d274",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02898-02959_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_02960-03020_S",
+   "title_ar": "أصوات المنهج الجديد — 02960-03020_S",
+   "size": 419290,
+   "sha256": "bfb8d22773dad87ddd2d171b8f8ba12e83bec703bc08a32cbb9a6841d7e8abfd",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_02960-03020_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03021-03080_S",
+   "title_ar": "أصوات المنهج الجديد — 03021-03080_S",
+   "size": 381087,
+   "sha256": "27e3337dad0b995064ac59dccca8ce755230786ef11f10260f9c340e1d3a0b86",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03021-03080_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03081-03141_S",
+   "title_ar": "أصوات المنهج الجديد — 03081-03141_S",
+   "size": 449910,
+   "sha256": "7eb2c18a7fb839b5a0928042786a276eeac79a63b466ce034e769394c5707134",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03081-03141_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03142-03203_S",
+   "title_ar": "أصوات المنهج الجديد — 03142-03203_S",
+   "size": 325172,
+   "sha256": "acf903be03fa220da01453e57dd9ac82ad99c98edfad7f8ceaf68a94c841c444",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03142-03203_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03204-03267_S",
+   "title_ar": "أصوات المنهج الجديد — 03204-03267_S",
+   "size": 454632,
+   "sha256": "6a727d0ba97860866e68019fc4548a02697f28886d29ffac5c74e0f28528fec7",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03204-03267_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03268-03327_S",
+   "title_ar": "أصوات المنهج الجديد — 03268-03327_S",
+   "size": 373735,
+   "sha256": "c8b5e886ace8faaa40f84e4a924c8bc4b3594529c2851c65a9b51d37eb839e43",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03268-03327_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03328-03394_S",
+   "title_ar": "أصوات المنهج الجديد — 03328-03394_S",
+   "size": 427726,
+   "sha256": "bcb9931ee3cebed4d87c4a56891db8dcd847a134addc9276dcb8db60437e3e82",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03328-03394_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03396-03461_S",
+   "title_ar": "أصوات المنهج الجديد — 03396-03461_S",
+   "size": 383285,
+   "sha256": "3eb5f57997b84f7554c59c18849309b783ad8c4fdead284dfb38bda8520de95e",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03396-03461_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03462-03523_S",
+   "title_ar": "أصوات المنهج الجديد — 03462-03523_S",
+   "size": 408527,
+   "sha256": "25c7445f309998bdea68baa6556fbccaa4cbf78b868ab6db661cc79112c5a822",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03462-03523_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03524-03585_S",
+   "title_ar": "أصوات المنهج الجديد — 03524-03585_S",
+   "size": 403004,
+   "sha256": "9a2c97fcdeefa590d811cbf040f94e8e49678a894f21a5ca14c37e3d13eed78c",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03524-03585_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03586-03647_S",
+   "title_ar": "أصوات المنهج الجديد — 03586-03647_S",
+   "size": 504887,
+   "sha256": "3472d19791b6bb92c83a54b14a057a8ea1e43cfe07b8fcdf554cd995ddaad64f",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03586-03647_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03648-03709_S",
+   "title_ar": "أصوات المنهج الجديد — 03648-03709_S",
+   "size": 402165,
+   "sha256": "20660ae4d2d4d782dc3e21b94a5da3f3e6b5e9dadba6729cb0139ed8fbfb6e7e",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03648-03709_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03710-03772_S",
+   "title_ar": "أصوات المنهج الجديد — 03710-03772_S",
+   "size": 447134,
+   "sha256": "5bcf78c073c95e8ea5e9ee21feee783f5d7537fd917e2644336d14af77b9d03a",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03710-03772_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03773-03834_S",
+   "title_ar": "أصوات المنهج الجديد — 03773-03834_S",
+   "size": 356874,
+   "sha256": "8edfc4d4056c10fde6fc46bcc7e7294f178687006cb1db55893f4c21734ec8ff",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03773-03834_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03835-03894_S",
+   "title_ar": "أصوات المنهج الجديد — 03835-03894_S",
+   "size": 426273,
+   "sha256": "86b004f563e3fb7ab17ddf40261100af379f24128094d7edd33aecd8a33b7b2f",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03835-03894_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03895-03954_S",
+   "title_ar": "أصوات المنهج الجديد — 03895-03954_S",
+   "size": 377232,
+   "sha256": "6ea65b667b08d67212c3b988894f655449aca5797a098acc6ee4e31aee584540",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03895-03954_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_03955-04016_S",
+   "title_ar": "أصوات المنهج الجديد — 03955-04016_S",
+   "size": 462728,
+   "sha256": "cdfe6b6c8c6ab14c0261b31f4e7c4cd85d9930826f89fccf94ccdbc4e477294e",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_03955-04016_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_04017-04076_S",
+   "title_ar": "أصوات المنهج الجديد — 04017-04076_S",
+   "size": 341169,
+   "sha256": "5d34b09343d53d605fa132e851e48d99bdbe156a2bf0f59095441a8b87cdc71b",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_04017-04076_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
+  },
+  {
+   "id": "cur_04077-04136_S",
+   "title_ar": "أصوات المنهج الجديد — 04077-04136_S",
+   "size": 431941,
+   "sha256": "f212cc0a8e76bf81fe309cab1337b7d69e41e36686924b917021471001008256",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-cur-v1/cur_04077-04136_S.zip",
+   "level": "a2",
+   "kind": "lesson",
+   "clips": 60
   }
  ]
 }
