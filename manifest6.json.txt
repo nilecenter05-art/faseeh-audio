@@ -4297,6 +4297,16 @@
    "level": "en_b1",
    "kind": "lesson",
    "clips": 31
+  },
+  {
+   "id": "cur_b1_en_0574-0606",
+   "title_ar": "أصوات B1 إنجليزي — دفعة 0574–0606",
+   "size": 760637,
+   "sha256": "c3a31fdda922e569beef4734b5310f944b709b2b70301bbd213e10d9649efcd9",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b1-v1/cur_b1_en_0574-0606_S.zip",
+   "level": "en_b1",
+   "kind": "lesson",
+   "clips": 33
   }
  ]
 }
