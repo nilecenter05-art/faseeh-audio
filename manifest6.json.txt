@@ -4437,6 +4437,16 @@
    "level": "b2",
    "kind": "lesson",
    "clips": 32
+  },
+  {
+   "id": "cur_b2_en_0384-0417",
+   "title_ar": "أصوات B2 إنجليزي — دفعة 0384–0417",
+   "size": 739547,
+   "sha256": "20b64e5940ff2f576daa4939e0c90d561abf679d8666bc2b2d1fbfc8fc16f9ed",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b2-v1/cur_b2_en_0384-0417_S.zip",
+   "level": "b2",
+   "kind": "lesson",
+   "clips": 34
   }
  ]
 }
