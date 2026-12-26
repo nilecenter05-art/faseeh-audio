@@ -4477,6 +4477,16 @@
    "level": "b2",
    "kind": "lesson",
    "clips": 32
+  },
+  {
+   "id": "cur_b2_en_0514-0543",
+   "title_ar": "أصوات B2 إنجليزي — دفعة 0514–0543",
+   "size": 563635,
+   "sha256": "bbcf8b585e90fb11ffd766629319cf14645bd4aec0c6a2543f80b339e90fbc51",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-b2-v1/cur_b2_en_0514-0543_S.zip",
+   "level": "b2",
+   "kind": "lesson",
+   "clips": 30
   }
  ]
 }
