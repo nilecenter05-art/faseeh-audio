@@ -4717,6 +4717,16 @@
    "level": "c1",
    "kind": "lesson",
    "clips": 18
+  },
+  {
+   "id": "cur_c1_en_0413-0430",
+   "title_ar": "أصوات C1 إنجليزي — دفعة 0413–0430",
+   "size": 350601,
+   "sha256": "9e2c61c582f006ee6f3d5e730594da046acf01ade36bf8da2b6cd47bb928f3e0",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-c1-v1/cur_c1_en_0413-0430_S.zip",
+   "level": "c1",
+   "kind": "lesson",
+   "clips": 18
   }
  ]
 }
