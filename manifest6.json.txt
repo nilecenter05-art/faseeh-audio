@@ -4997,6 +4997,16 @@
    "level": "c2",
    "kind": "lesson",
    "clips": 18
+  },
+  {
+   "id": "cur_c2_en_0343-0360",
+   "title_ar": "أصوات C2 إنجليزي — دفعة 0343–0360",
+   "size": 429214,
+   "sha256": "f7f765ce511f44ed17fb30d629fded8ba8c5a0d9f37b0308586c07f8ec64efea",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-c2-v1/cur_c2_en_0343-0360_S.zip",
+   "level": "c2",
+   "kind": "lesson",
+   "clips": 18
   }
  ]
 }
