@@ -4927,6 +4927,16 @@
    "level": "c2",
    "kind": "lesson",
    "clips": 18
+  },
+  {
+   "id": "cur_c2_en_0217-0234",
+   "title_ar": "أصوات C2 إنجليزي — دفعة 0217–0234",
+   "size": 435535,
+   "sha256": "085ee6b36a41314ff48434621cdf2e036f2e17d8ad0fb29b0874fbc7ae251dba",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-c2-v1/cur_c2_en_0217-0234_S.zip",
+   "level": "c2",
+   "kind": "lesson",
+   "clips": 18
   }
  ]
 }
