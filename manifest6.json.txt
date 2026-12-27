@@ -4687,6 +4687,16 @@
    "level": "c1",
    "kind": "lesson",
    "clips": 18
+  },
+  {
+   "id": "cur_c1_en_0359-0376",
+   "title_ar": "أصوات C1 إنجليزي — دفعة 0359–0376",
+   "size": 391100,
+   "sha256": "860a4c7babf0b317ea92c95998018cbbad651d2a1cd2ef1e6e4446a754fa57e4",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-c1-v1/cur_c1_en_0359-0376_S.zip",
+   "level": "c1",
+   "kind": "lesson",
+   "clips": 18
   }
  ]
 }
