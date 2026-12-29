@@ -5157,6 +5157,136 @@
    "level": "a1",
    "kind": "lesson",
    "clips": 961
+  },
+  {
+   "id": "bc_bc_clips_1",
+   "title_ar": "أصوات B1 (الدرسية) (1 من 4)",
+   "size": 20154311,
+   "sha256": "e27ed0ed9df2e8e97dc0fb4c155c285faa258d8dbe6edafc315d24fe3232e7ce",
+   "url": "bc_clips_1.zip.txt",
+   "level": "b1",
+   "kind": "lesson",
+   "clips": 2682
+  },
+  {
+   "id": "bc_bc_clips_2",
+   "title_ar": "أصوات B1 (الدرسية) (2 من 4)",
+   "size": 20156048,
+   "sha256": "a33afaea92c3eca69f91c9b2ef6d802540948fcb4526e97960f00f4967bd0330",
+   "url": "bc_clips_2.zip.txt",
+   "level": "b1",
+   "kind": "lesson",
+   "clips": 2631
+  },
+  {
+   "id": "bc_bc_clips_3",
+   "title_ar": "أصوات B1 (الدرسية) (3 من 4)",
+   "size": 20155610,
+   "sha256": "f6a8e2d6e0d9d5cbfeadc5e6b111b48b0a131f2cdb0aa1317a7b0a85ee1a9a32",
+   "url": "bc_clips_3.zip.txt",
+   "level": "b1",
+   "kind": "lesson",
+   "clips": 2680
+  },
+  {
+   "id": "bc_bc_clips_4",
+   "title_ar": "أصوات B1 (الدرسية) (4 من 4)",
+   "size": 7650365,
+   "sha256": "bd81caf96b618881b80f8a24d22baa43e7e3b967a67dd37f9432621282a2ddc8",
+   "url": "bc_clips_4.zip.txt",
+   "level": "b1",
+   "kind": "lesson",
+   "clips": 1003
+  },
+  {
+   "id": "bc_bc_clips_5",
+   "title_ar": "أصوات B2 (الدرسية) (5 من 3)",
+   "size": 20168052,
+   "sha256": "9606e22b968e234d6b610f380c369d759ff783e65041c08f7bc97f87ee96a5de",
+   "url": "bc_clips_5.zip.txt",
+   "level": "b2",
+   "kind": "lesson",
+   "clips": 2730
+  },
+  {
+   "id": "bc_bc_clips_6",
+   "title_ar": "أصوات B2 (الدرسية) (6 من 3)",
+   "size": 20165288,
+   "sha256": "7a7fec416360dcc3c2f3d3b4f51aaf0fcb6b51e53f8d8b0bc52c85f5cd220fef",
+   "url": "bc_clips_6.zip.txt",
+   "level": "b2",
+   "kind": "lesson",
+   "clips": 2724
+  },
+  {
+   "id": "bc_bc_clips_7",
+   "title_ar": "أصوات B2 (الدرسية) (7 من 3)",
+   "size": 18146500,
+   "sha256": "0c8ce9478a0c4b2a11f771979c4b19a6a4820d37a0b7d2bc442b1ecd6bd8be92",
+   "url": "bc_clips_7.zip.txt",
+   "level": "b2",
+   "kind": "lesson",
+   "clips": 2444
+  },
+  {
+   "id": "bc_bc_clips_8",
+   "title_ar": "أصوات C1 (الدرسية) (8 من 3)",
+   "size": 20161393,
+   "sha256": "a95e458c09a9c8ce1f88518c8efd32fb1a19ccbb834c8aacdf1c6c28ca5ede27",
+   "url": "bc_clips_8.zip.txt",
+   "level": "c1",
+   "kind": "lesson",
+   "clips": 2675
+  },
+  {
+   "id": "bc_bc_clips_9",
+   "title_ar": "أصوات C1 (الدرسية) (9 من 3)",
+   "size": 20165730,
+   "sha256": "5eaef0a0000cbe8db6dff21bb4a11b6571d8d6c5e0afa5a63f5aef466cbcb00e",
+   "url": "bc_clips_9.zip.txt",
+   "level": "c1",
+   "kind": "lesson",
+   "clips": 2696
+  },
+  {
+   "id": "bc_bc_clips_10",
+   "title_ar": "أصوات C1 (الدرسية) (10 من 3)",
+   "size": 10696408,
+   "sha256": "9614eb27aa7605aaff7ae88b37e8d998b0df059dadd3e04da588aff99d58ec90",
+   "url": "bc_clips_10.zip.txt",
+   "level": "c1",
+   "kind": "lesson",
+   "clips": 1397
+  },
+  {
+   "id": "bc_bc_clips_11",
+   "title_ar": "أصوات C2 (الدرسية) (11 من 3)",
+   "size": 20101226,
+   "sha256": "e4472882747153eb3496d8ddf2387062b2825266a32fb6166b3b554913502acb",
+   "url": "bc_clips_11.zip.txt",
+   "level": "c2",
+   "kind": "lesson",
+   "clips": 2208
+  },
+  {
+   "id": "bc_bc_clips_12",
+   "title_ar": "أصوات C2 (الدرسية) (12 من 3)",
+   "size": 20108047,
+   "sha256": "7a884092997295496a69219491563140672e176af775dd271c609696e9d73a00",
+   "url": "bc_clips_12.zip.txt",
+   "level": "c2",
+   "kind": "lesson",
+   "clips": 2230
+  },
+  {
+   "id": "bc_bc_clips_13",
+   "title_ar": "أصوات C2 (الدرسية) (13 من 3)",
+   "size": 11239587,
+   "sha256": "381e875df5534782373600ee27934874b6edee3a1f9bf4b83586c7479c645fdf",
+   "url": "bc_clips_13.zip.txt",
+   "level": "c2",
+   "kind": "lesson",
+   "clips": 1220
   }
  ]
 }
