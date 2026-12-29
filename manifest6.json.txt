@@ -5287,6 +5287,36 @@
    "level": "c2",
    "kind": "lesson",
    "clips": 1220
+  },
+  {
+   "id": "bc_bc_b1_overlap",
+   "title_ar": "أصوات B1 — مكملة (مشتركة مع مستوى آخر)",
+   "size": 1218483,
+   "sha256": "4ec31028e2f7ecc0cac845285ebd27e6b34a4af53fbac0f92d6ed4d748b90d34",
+   "url": "bc_b1_overlap.zip.txt",
+   "level": "b1",
+   "kind": "lesson",
+   "clips": 268
+  },
+  {
+   "id": "bc_bc_b2_overlap",
+   "title_ar": "أصوات B2 — مكملة (مشتركة مع مستوى آخر)",
+   "size": 1253267,
+   "sha256": "3219e12a545776211d968cebbdfa7c436ed60062e25727f59d4419bb963ef4f3",
+   "url": "bc_b2_overlap.zip.txt",
+   "level": "b2",
+   "kind": "lesson",
+   "clips": 249
+  },
+  {
+   "id": "bc_bc_c1_overlap",
+   "title_ar": "أصوات C1 — مكملة (مشتركة مع مستوى آخر)",
+   "size": 561419,
+   "sha256": "74d30f3c308529b51e9651f03754a616ef59280d2531a4fed09196696726d2fb",
+   "url": "bc_c1_overlap.zip.txt",
+   "level": "c1",
+   "kind": "lesson",
+   "clips": 122
   }
  ]
 }
