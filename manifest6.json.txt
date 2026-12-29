@@ -5320,13 +5320,14 @@
   },
   {
    "id": "gap_001",
-   "title_ar": "life_simulator — a1_a2",
+   "title_ar": "life_simulator — a1",
    "size": 911233,
    "sha256": "5f88ee8f8178e82cd77d892fb9127d754174cda4086d4c7b1a59018df8a4f455",
    "url": "gap_001.zip.txt",
-   "level": "a1_a2",
+   "level": "a1",
    "kind": "life_simulator",
-   "clips": 82
+   "clips": 82,
+   "level_original": "a1_a2"
   },
   {
    "id": "gap_002",
@@ -5390,13 +5391,14 @@
   },
   {
    "id": "gap_008",
-   "title_ar": "life_simulator — a2_b1",
+   "title_ar": "life_simulator — a2",
    "size": 648640,
    "sha256": "94220c554325f1ea6b4977913f990a8e65e9614fab496fd7e1119413ba110981",
    "url": "gap_008.zip.txt",
-   "level": "a2_b1",
+   "level": "a2",
    "kind": "life_simulator",
-   "clips": 56
+   "clips": 56,
+   "level_original": "a2_b1"
   },
   {
    "id": "gap_009",
@@ -5480,13 +5482,14 @@
   },
   {
    "id": "gap_017",
-   "title_ar": "life_simulator — b1_b2",
+   "title_ar": "life_simulator — b1",
    "size": 530800,
    "sha256": "e42f4ac13e98956febb7947d8336dbf1d009aa9266e7eede72fa089e805c9bbf",
    "url": "gap_017.zip.txt",
-   "level": "b1_b2",
+   "level": "b1",
    "kind": "life_simulator",
-   "clips": 42
+   "clips": 42,
+   "level_original": "b1_b2"
   },
   {
    "id": "gap_018",
@@ -5550,13 +5553,14 @@
   },
   {
    "id": "gap_024",
-   "title_ar": "life_simulator — b2_c1",
+   "title_ar": "life_simulator — b2",
    "size": 211978,
    "sha256": "a0a33305c5b112a1f1da8535632e6337bf663452578ed5de5b1622d43b3aa92a",
    "url": "gap_024.zip.txt",
-   "level": "b2_c1",
+   "level": "b2",
    "kind": "life_simulator",
-   "clips": 14
+   "clips": 14,
+   "level_original": "b2_c1"
   },
   {
    "id": "gap_025",
@@ -5990,13 +5994,14 @@
   },
   {
    "id": "gap_068",
-   "title_ar": "phrasebook — غير محدد",
+   "title_ar": "phrasebook — pre_a1",
    "size": 904205,
    "sha256": "6a38448fb0fab6b6942c174cf76d17a49fd6c02709728c282a3551b1c86bb8de",
    "url": "gap_068.zip.txt",
-   "level": "غير محدد",
+   "level": "pre_a1",
    "kind": "phrasebook",
-   "clips": 114
+   "clips": 114,
+   "level_original": "غير محدد"
   }
  ]
 }
