@@ -6022,6 +6022,16 @@
       "level": "pre_a1",
       "kind": "lesson",
       "clips": 520
+    },
+    {
+      "id": "pre_a1_audio_v2_p3",
+      "title_ar": "صوت Pre-A1 — دفعة ٣",
+      "size": 10339432,
+      "sha256": "4a4ea2e44d811bd7ff6eb9b32523f39173817598b6ff6bda4187cb42937857ab",
+      "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-v2/pack-pre_a1_v2_p3.zip",
+      "level": "pre_a1",
+      "kind": "lesson",
+      "clips": 494
     }
   ]
 }
