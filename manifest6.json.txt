@@ -5127,6 +5127,36 @@
    "level": "a2",
    "kind": "lesson",
    "clips": 1475
+  },
+  {
+   "id": "a1_clips_1",
+   "title_ar": "أصوات A1 الجديدة (1/3)",
+   "size": 19258349,
+   "sha256": "7d9e419ce80d5d5069e880160411fe4faa57986f96ec3e975048b09893f92a1c",
+   "url": "a1_clips_1.zip.txt",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 3009
+  },
+  {
+   "id": "a1_clips_2",
+   "title_ar": "أصوات A1 الجديدة (2/3)",
+   "size": 19272582,
+   "sha256": "0d055d709118cdd1bb171ec27a6194b085434a5404da778d7641566fa900f5bb",
+   "url": "a1_clips_2.zip.txt",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 3129
+  },
+  {
+   "id": "a1_clips_3",
+   "title_ar": "أصوات A1 الجديدة (3/3)",
+   "size": 5985513,
+   "sha256": "66f1edf92f7a2385bb80d6c9472684b542ca604f342014448e176153e8e97e89",
+   "url": "a1_clips_3.zip.txt",
+   "level": "a1",
+   "kind": "lesson",
+   "clips": 961
   }
  ]
 }
