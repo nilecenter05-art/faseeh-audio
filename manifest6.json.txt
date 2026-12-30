@@ -6372,6 +6372,16 @@
    "level": "b1",
    "kind": "lesson",
    "clips": 50
+  },
+  {
+   "id": "b1_audio_v2_p22",
+   "title_ar": "صوت B1 — دفعة 22",
+   "size": 1604498,
+   "sha256": "ef73da689ca27421256b9186c490c9d178d0dd90d4014dd233f1197f716fd4ea",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-v2/pack-b1_p22.zip",
+   "level": "b1",
+   "kind": "lesson",
+   "clips": 47
   }
  ]
 }
