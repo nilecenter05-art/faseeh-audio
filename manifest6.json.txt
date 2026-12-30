@@ -6332,6 +6332,16 @@
    "level": "b1",
    "kind": "lesson",
    "clips": 26
+  },
+  {
+   "id": "b1_audio_v2_p18",
+   "title_ar": "صوت B1 — دفعة 18",
+   "size": 1187398,
+   "sha256": "0f4c4e55d05a148f8df418238615041558d520280ccfc53a8e649704ef7b9d28",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-v2/pack-b1_p18.zip",
+   "level": "b1",
+   "kind": "lesson",
+   "clips": 34
   }
  ]
 }
