@@ -6932,6 +6932,16 @@
    "level": "b1",
    "kind": "lesson",
    "clips": 31
+  },
+  {
+   "id": "b1_audio_v2_p78",
+   "title_ar": "صوت B1 — دفعة ٧٨",
+   "size": 868504,
+   "sha256": "f7fe41fb5fd9a2361f242a4afd6e7db0c15923210b19d1fdf28780c9bbafe051",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-v2/pack-b1_p78.zip",
+   "level": "b1",
+   "kind": "lesson",
+   "clips": 30
   }
  ]
 }
