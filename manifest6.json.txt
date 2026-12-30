@@ -7292,6 +7292,16 @@
    "level": "b1",
    "kind": "lesson",
    "clips": 31
+  },
+  {
+   "id": "b1_audio_v2_p115",
+   "title_ar": "صوت B1 — دفعة 115",
+   "size": 994387,
+   "sha256": "13590f83228c239047c442a4f0767e161f87c215187730cdacdbcc32df7250d0",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-v2/pack-b1_p115.zip",
+   "level": "b1",
+   "kind": "lesson",
+   "clips": 29
   }
  ]
 }
