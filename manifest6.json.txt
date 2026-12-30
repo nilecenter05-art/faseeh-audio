@@ -6004,16 +6004,6 @@
       "level_original": "غير محدد"
     },
     {
-      "id": "pre_a1_audio_v2_test",
-      "title_ar": "صوت Pre-A1 — دفعة تجريبية",
-      "size": 878634,
-      "sha256": "d1c9a70d5b5cb98a687f3ad5ab48edb0d4d50bd23f1828d5078089f5e7329122",
-      "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-v2/pack-pre_a1_v2_test.zip",
-      "level": "pre_a1",
-      "kind": "lesson",
-      "clips": 50
-    },
-    {
       "id": "pre_a1_audio_v2_p2",
       "title_ar": "صوت Pre-A1 — دفعة ٢",
       "size": 9242451,
