@@ -6142,6 +6142,16 @@
       "level": "a1",
       "kind": "lesson",
       "clips": 500
+    },
+    {
+      "id": "a1_audio_v2_p2",
+      "title_ar": "صوت A1 — دفعة ٢",
+      "size": 13673256,
+      "sha256": "bb61638d58bc997f34971633393cd8aab80b2f33fcff455071af04e2a4b34826",
+      "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-v2/pack-a1_p2.zip",
+      "level": "a1",
+      "kind": "lesson",
+      "clips": 500
     }
   ]
 }
