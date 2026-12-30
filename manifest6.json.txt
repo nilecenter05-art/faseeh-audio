@@ -7032,6 +7032,16 @@
    "level": "b1",
    "kind": "lesson",
    "clips": 30
+  },
+  {
+   "id": "b1_audio_v2_p89",
+   "title_ar": "صوت B1 — دفعة ٨٩",
+   "size": 998809,
+   "sha256": "469bf19c17c2ea8a04a3469dba9fc93ab306ed40d80e0153c7ffad2f9b9c6325",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-v2/pack-b1_p89.zip",
+   "level": "b1",
+   "kind": "lesson",
+   "clips": 31
   }
  ]
 }
