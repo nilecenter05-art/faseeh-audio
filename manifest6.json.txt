@@ -7332,6 +7332,16 @@
    "level": "b1",
    "kind": "lesson",
    "clips": 80
+  },
+  {
+   "id": "b1_audio_v2_b03",
+   "title_ar": "صوت B1 — دفعة 03",
+   "size": 1893611,
+   "sha256": "e2ba67c47f0b124447668192a5874364f27b1ed3954f8f0186f087f7214cf059",
+   "url": "https://github.com/nilecenter05-art/faseeh-audio/releases/download/packs-v2/pack-b1_b03.zip",
+   "level": "b1",
+   "kind": "lesson",
+   "clips": 80
   }
  ]
 }
